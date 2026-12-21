@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>GlowMatch — Teman Pencari Makeupmu</title>
 <style>
-:root{--bg:#fdf6f9;--card:#fff;--ink:#2b1b24;--mute:#7a6671;--line:#efdbe5;--pri:#ad1457;--pri-ink:#fff;--soft:#fce4ec;--ok:#2e7d32;--warn:#e65100;--err-bg:#fdecea;--err:#b3261e}
+:root{--bg:#fdf6f9;--card:#fff;--ink:#2b1b24;--mute:#7a6671;--line:#efdbe5;--pri:#ad1457;--pri-ink:#fff;--soft:#fce4ec;--ok:#2e7d32;--warn:#e65100;--err-bg:#fdecea;--err:#b3261e;--shadow:0 14px 40px #64143a12}
 [data-theme=dark]{--bg:#17101a;--card:#221823;--ink:#f6e8ef;--mute:#b79eab;--line:#3a2a3a;--pri:#f48fb1;--pri-ink:#2b1020;--soft:#3a1d2c;--ok:#81c784;--warn:#ffb74d;--err-bg:#3d1f1f;--err:#ffb4ab}
-*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
-header{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:12px;padding:10px 28px 10px 20px;flex-wrap:wrap}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,Arial,sans-serif;background:radial-gradient(circle at 50% -20%,var(--soft),transparent 34rem),var(--bg);color:var(--ink);line-height:1.5;min-width:320px}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--card) 94%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:18px;padding:12px max(28px,calc((100vw - 1200px)/2));flex-wrap:wrap}
 .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px}.logo small{display:block;font-weight:400;font-size:12px;color:var(--mute)}
 .logo i{font-style:normal;width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,#ec407a,#7e57c2);display:grid;place-items:center;color:#fff}
 nav{display:flex;gap:4px;flex:1 1 460px;min-width:0;justify-content:center;flex-wrap:wrap}
@@ -17,17 +17,18 @@ nav button.on{background:var(--soft);color:var(--pri);font-weight:600}nav button
 .btn{border-color:var(--line);background:var(--card);color:var(--ink)}.btn.pri{background:var(--pri);color:var(--pri-ink);border-color:var(--pri);font-weight:600}.btn:disabled{opacity:.5}
 #theme{flex:0 0 auto;white-space:nowrap;min-width:max-content}
 #banner{display:none;padding:10px 20px;background:var(--err-bg);color:var(--err);font-size:14px}#banner.info{background:var(--soft);color:var(--pri)}
-main{max-width:1000px;margin:0 auto;padding:24px 16px 80px}section{display:none}section.on{display:block}
-h1{font-size:30px;margin:0 0 6px}h2{margin:24px 0 8px}.eyebrow{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--pri);font-weight:700}.mute{color:var(--mute)}
-.hero{text-align:center;padding:30px 0 10px}.hero .mascot{font-size:64px}.hero h1{font-size:44px}
+main{max-width:1200px;margin:0 auto;padding:38px 28px 110px}section{display:none}section.on{display:block}
+h1{font-size:clamp(28px,3vw,38px);line-height:1.14;margin:0 0 8px;letter-spacing:-.035em}h2{margin:28px 0 10px}.eyebrow{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--pri);font-weight:700}.mute{color:var(--mute)}
+.hero{max-width:1040px;text-align:center;padding:28px 0 20px;margin:auto}.hero .mascot{font-size:72px;filter:drop-shadow(0 12px 14px #ad145733)}.hero h1{font-size:clamp(38px,5vw,58px);margin-top:4px}.hero p{max-width:650px;margin:0 auto}
+.beauty-hero{position:relative;max-width:1040px;min-height:640px;margin:4px auto 22px;padding:25px;overflow:hidden;border-radius:28px;background:linear-gradient(140deg,#f8b1bd 0%,#ffced4 45%,#f5a0ad 100%);box-shadow:0 28px 55px #8d1e4526;text-align:left}.beauty-hero:before{content:"";position:absolute;inset:58px 28px 28px;border-radius:28px;background:radial-gradient(circle at 52% 47%,#ff7589 0%,#e82c55 31%,#a40829 74%,#73001c 100%);box-shadow:inset 0 0 0 1px #ffffff77,0 20px 32px #9e183644}.beauty-nav{position:relative;z-index:1;display:flex;justify-content:space-between;align-items:center;color:#fff;font-size:12px;padding:0 24px}.beauty-nav span{opacity:.85}.beauty-brand{font-weight:800;letter-spacing:.36em;font-size:16px}.beauty-brand:before{content:"✦";margin-right:9px;font-size:20px}.beauty-copy{position:relative;z-index:1;color:#fff;padding:45px 48px;width:67%}.beauty-copy .eyebrow{color:#ffe0e5;letter-spacing:.45em}.beauty-copy h1{font-size:clamp(48px,7.2vw,100px);line-height:.86;letter-spacing:-.07em;color:#fff;margin:12px 0 18px}.beauty-copy p{max-width:245px;margin:0;font-size:14px}.beauty-cta{margin-top:25px;display:inline-flex;align-items:center;gap:18px;padding:8px 9px 8px 19px;border-radius:999px;border:0;background:#fff;color:#5f0920;font-weight:800;font-size:12px;cursor:pointer}.beauty-cta b{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:#ed315a;color:#fff;font-size:19px}.lip-card{position:absolute;z-index:2;left:72px;bottom:90px;width:145px;border:6px solid #fff;border-radius:14px;background:#ffe2dd;padding:8px;text-align:center;color:#531124;box-shadow:0 15px 22px #63001d55}.lip-swatch{height:74px;border-radius:7px;background:linear-gradient(155deg,#6e001e,#ed526b 52%,#8c0b2a);position:relative;overflow:hidden}.lip-swatch:after{content:"";position:absolute;left:15px;top:24px;width:96px;height:25px;background:linear-gradient(#ee8290,#a10c31);border-radius:50%;transform:rotate(-8deg)}.lip-card small{display:block;letter-spacing:.32em;font-size:7px;margin-top:10px}.lip-card b{display:block;font-size:16px;line-height:1;margin:7px 0}.product-stage{position:absolute;z-index:2;left:50%;bottom:29px;width:365px;height:390px;transform:translateX(-48%)}.powder{position:absolute;left:38px;top:145px;width:300px;height:210px;border-radius:50%;background:radial-gradient(ellipse,#ff9eae 0 5%,transparent 6%),radial-gradient(ellipse,#ec6e83 0 22%,transparent 23%);filter:blur(1px);opacity:.9}.bottle{position:absolute;left:118px;top:67px;width:130px;height:240px;border-radius:21px 21px 31px 31px;background:linear-gradient(90deg,#a74a31,#ffd9b5 18%,#f7ad7c 51%,#783124);border:3px solid #ffd6c1;box-shadow:18px 18px 25px #5d001f77;transform:rotate(9deg)}.bottle:before{content:"";position:absolute;left:34px;top:-95px;width:60px;height:100px;border-radius:13px 13px 7px 7px;background:linear-gradient(90deg,#603323,#ffd2ae 35%,#94462e);border:3px solid #f8c59d}.bottle:after{content:"GLOW\A MATCH";white-space:pre;position:absolute;top:82px;width:100%;text-align:center;line-height:1.6;color:#552218;font-size:13px;letter-spacing:.2em}.lipstick{position:absolute;left:44px;bottom:34px;width:48px;height:210px;border-radius:20px;background:linear-gradient(90deg,#6c2430,#ffaea0 48%,#7a1c2c);transform:rotate(-28deg);box-shadow:8px 12px 20px #59001b88}.lipstick:before{content:"";position:absolute;top:-68px;left:3px;width:40px;height:82px;border-radius:50% 50% 11px 11px;background:linear-gradient(110deg,#8a182c,#ff95a5 55%,#a31936)}.compact{position:absolute;right:22px;bottom:70px;width:142px;height:72px;border-radius:50%;background:linear-gradient(#ffc0bc,#9b172f 25%,#651022 28%,#f18b90 32%,#ce455b 75%);transform:rotate(24deg);box-shadow:8px 12px 20px #59001b88}.compact:after{content:"GLOWMATCH";position:absolute;inset:20px 0;text-align:center;color:#fff;font-size:9px;letter-spacing:.28em}.beauty-benefits{position:absolute;z-index:2;right:50px;bottom:84px;color:#fff;display:grid;gap:16px}.benefit{display:flex;gap:10px;align-items:center;font-size:12px}.benefit i{font-style:normal;width:36px;height:36px;border:1px solid #ffffff77;border-radius:50%;display:grid;place-items:center;font-size:17px}.benefit b{display:block}.beauty-stats{position:absolute;z-index:2;bottom:37px;left:48px;display:flex;color:#fff}.beauty-stats div{padding:0 17px;border-right:1px solid #ffffff77}.beauty-stats div:first-child{padding-left:0}.beauty-stats div:last-child{border:0}.beauty-stats b{display:block;font-size:19px}.beauty-stats small{font-size:9px;opacity:.85}
 .chips{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:16px 0}.chip{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:8px 14px;cursor:pointer;font:inherit;color:var(--ink)}.chip:hover{border-color:var(--pri)}
 #chat{display:flex;flex-direction:column;gap:10px;margin:10px 0 90px}.msg{max-width:85%;padding:10px 14px;border-radius:16px;border:1px solid var(--line);background:var(--card)}.msg.me{align-self:flex-end;background:var(--soft)}
-.composer{position:fixed;left:0;right:0;bottom:0;background:linear-gradient(transparent,var(--bg) 30%);padding:16px}.composer form{max-width:840px;margin:0 auto;display:flex;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 6px 6px 18px;box-shadow:0 4px 20px #0002}
+.composer{position:fixed;left:0;right:0;bottom:0;z-index:4;background:linear-gradient(transparent,var(--bg) 30%);padding:22px 24px max(16px,env(safe-area-inset-bottom))}.composer form{max-width:840px;margin:0 auto;display:flex;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 6px 6px 18px;box-shadow:var(--shadow)}
 .composer input{flex:1;border:0;background:none;color:var(--ink);font:inherit;outline:none}.composer .send{width:42px;height:42px;border-radius:50%;border:0;background:var(--pri);color:var(--pri-ink);font-size:18px;cursor:pointer}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin:12px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin:14px 0;box-shadow:var(--shadow)}
 table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--mute);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.05em}
 .scroll{overflow-x:auto}.tag{display:inline-block;background:var(--soft);color:var(--pri);border-radius:999px;padding:2px 10px;font-size:12px;margin:2px 4px 2px 0}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}.prod{border:1px solid var(--line);border-radius:14px;padding:12px;background:var(--card)}.prod b{display:block}.price{color:var(--pri);font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(245px,1fr));gap:16px}.prod{border:1px solid var(--line);border-radius:16px;padding:16px;background:var(--card);box-shadow:var(--shadow);transition:transform .18s ease,border-color .18s ease}.prod:hover{transform:translateY(-3px);border-color:var(--pri)}.prod b{display:block;margin:4px 0}.price{color:var(--pri);font-weight:700}
 .bar{height:8px;border-radius:4px;background:var(--line);overflow:hidden;min-width:90px}.bar>div{height:100%;background:var(--pri)}
 .heart{border:0;background:none;font-size:18px;cursor:pointer;color:var(--pri)}
 .row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.row.sp{justify-content:space-between}
@@ -35,7 +36,29 @@ input,select{font:inherit;padding:9px 12px;border-radius:10px;border:1px solid v
 dialog{border:1px solid var(--line);border-radius:18px;background:var(--card);color:var(--ink);max-width:460px;width:92%}dialog::backdrop{background:#0006}
 .f{display:grid;gap:4px;margin:10px 0}.f label{font-size:13px;color:var(--mute)}.f select,.f input{width:100%}
 .ok{color:var(--ok)}.warn{color:var(--warn)}pre{white-space:pre-wrap}
-@media(max-width:640px){header{padding:10px 16px 10px 12px}.hero h1{font-size:32px}nav{justify-content:flex-start;flex-basis:100%;order:3}#theme{margin-left:auto}}
+@media(min-width:900px){
+  #beranda.on{min-height:calc(100vh - 180px);display:flex;flex-direction:column;justify-content:center}
+  #chat{max-width:840px;width:100%;margin:20px auto 90px}
+  section.on:not(#beranda){max-width:1100px;margin:auto}
+}
+@media(max-width:700px){
+  body{background:var(--bg)}
+  header{gap:8px;padding:10px 12px 8px;align-items:center}
+  .logo{font-size:16px;gap:8px}.logo small{display:none}.logo i{width:34px;height:34px;border-radius:10px}
+  #theme{margin-left:auto;padding:7px 10px;font-size:0;width:38px;height:38px;border-radius:50%}#theme::first-letter{font-size:17px}
+  nav{order:3;flex:1 0 100%;justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding:2px 0 4px}nav::-webkit-scrollbar{display:none}
+  nav button{flex:0 0 auto;padding:7px 11px;font-size:13px;white-space:nowrap}
+  main{padding:22px 16px 104px}h2{font-size:21px;margin-top:24px}
+  .hero{padding:24px 0 8px}.hero .mascot{font-size:56px}.hero h1{font-size:36px}.hero p{font-size:15px}.chips{justify-content:flex-start;margin:18px 0}.chip{font-size:13px;padding:8px 11px;text-align:left}
+  .beauty-hero{min-height:620px;border-radius:19px;padding:16px;margin:0 -4px 18px}.beauty-hero:before{inset:52px 12px 14px;border-radius:20px}.beauty-nav{padding:0 9px;font-size:10px}.beauty-nav span{display:none}.beauty-brand{font-size:13px}.beauty-copy{padding:38px 25px;width:100%}.beauty-copy h1{font-size:53px;max-width:300px}.beauty-copy p{font-size:12px;max-width:190px}.beauty-cta{margin-top:17px}.product-stage{transform:translateX(-45%) scale(.77);transform-origin:bottom center;bottom:17px}.lip-card{display:none}.beauty-benefits{right:23px;bottom:76px;gap:9px}.benefit{font-size:9px;gap:6px}.benefit i{width:26px;height:26px;font-size:12px}.beauty-stats{left:26px;bottom:25px}.beauty-stats div{padding:0 9px}.beauty-stats b{font-size:14px}.beauty-stats small{font-size:7px}
+  #chat{margin-bottom:80px}.msg{max-width:92%;padding:10px 12px;font-size:15px}
+  .composer{padding:14px 12px max(10px,env(safe-area-inset-bottom))}.composer form{padding-left:14px}.composer input{min-width:0;font-size:14px}.composer .send{width:40px;height:40px;flex:0 0 40px}
+  .card{padding:14px;border-radius:15px;margin:12px 0;box-shadow:none}.grid{grid-template-columns:1fr;gap:10px}.prod{padding:14px;box-shadow:none}
+  .row.sp{align-items:flex-start}.row.sp>label{width:100%;display:grid;gap:4px}.row.sp>label select{width:100%}
+  table{font-size:13px}th,td{padding:8px}.scroll{margin-left:-14px;margin-right:-14px;padding:0 14px}.scroll table{min-width:620px}
+  dialog{padding:18px;width:calc(100% - 24px)}
+}
+@media(max-width:380px){.hero h1{font-size:32px}.chips{gap:6px}.chip{padding:7px 9px;font-size:12px}main{padding-left:12px;padding-right:12px}}
 </style>
 </head>
 <body>
@@ -48,9 +71,19 @@ dialog{border:1px solid var(--line);border-radius:18px;background:var(--card);co
 <main>
 <section id="beranda">
   <div id="hero" class="hero">
-    <div class="mascot">💄</div>
-    <h1>Hai, aku GlowMatch!</h1>
-    <p class="mute">Bingung pilih makeup? Ceritakan jenis kulit, kebutuhan, dan budgetmu.<br>Aku susun rutinitas makeup yang pas, lengkap dengan alasannya.</p>
+    <div class="beauty-hero">
+      <div class="beauty-nav"><span>Produk &nbsp;&nbsp;&nbsp; Skincare</span><div class="beauty-brand">GLOWMATCH</div><span>Tentang &nbsp;&nbsp;&nbsp; Pilihanmu</span></div>
+      <div class="beauty-copy">
+        <div class="eyebrow">Dibuat untukmu</div>
+        <h1>GLOW<br>YOUR WAY</h1>
+        <p>Temukan makeup yang sesuai kulit, kebutuhan, dan budgetmu—untuk percaya diri setiap hari.</p>
+        <button class="beauty-cta" id="beautyStart">TEMUKAN PILIHANMU <b>→</b></button>
+      </div>
+      <div class="lip-card"><div class="lip-swatch"></div><small>ALL-DAY WEAR</small><b>WARNA<br>YANG PEDULI</b></div>
+      <div class="product-stage" aria-hidden="true"><div class="powder"></div><div class="lipstick"></div><div class="bottle"></div><div class="compact"></div></div>
+      <div class="beauty-benefits"><div class="benefit"><i>✧</i><span><b>Ramah Kulit</b>Nyaman untuk sehari-hari</span></div><div class="benefit"><i>✦</i><span><b>Tahan Lama</b>Menemani aktivitasmu</span></div><div class="benefit"><i>◌</i><span><b>Warna Pilihan</b>Untuk setiap mood</span></div></div>
+      <div class="beauty-stats"><div><b>50+</b><small>Pilihan produk</small></div><div><b>100%</b><small>Sesuai kebutuhan</small></div><div><b>4.8★</b><small>Rating pengguna</small></div></div>
+    </div>
     <div class="chips" id="chips"></div>
     <button class="btn" id="quickBtn">⚡ Pilih cepat</button>
   </div>
@@ -128,7 +161,7 @@ function miniCard(h){return `<div class="card" style="margin:10px 0 0"><div clas
 $("#chatForm").onsubmit=e=>{e.preventDefault();send($("#msg").value)};
 
 /* ---------- pilih cepat ---------- */
-$("#quickBtn").onclick=()=>$("#quick").showModal();$("#quickCancel").onclick=()=>$("#quick").close();
+$("#quickBtn").onclick=()=>$("#quick").showModal();$("#beautyStart").onclick=()=>$("#msg").focus();$("#quickCancel").onclick=()=>$("#quick").close();
 $("#quickForm").onsubmit=async e=>{const f=Object.fromEntries(new FormData(e.target));
   const p={kulit:+f.kulit,coverage:+f.coverage,budget:+f.budget,undertone:f.undertone,kebutuhan:f.kebutuhan};
   S.profil=p;$("#hero").style.display="none";bubble("Pilih cepat: "+esc(`kulit ${$("[name=kulit] option:checked").text}, ${f.kebutuhan}, budget ${rp(f.budget)}`),true);
