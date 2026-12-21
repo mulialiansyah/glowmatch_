@@ -35,6 +35,7 @@ table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;p
 input,select{font:inherit;padding:9px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
 dialog{border:1px solid var(--line);border-radius:18px;background:var(--card);color:var(--ink);max-width:460px;width:92%}dialog::backdrop{background:#0006}
 .f{display:grid;gap:4px;margin:10px 0}.f label{font-size:13px;color:var(--mute)}.f select,.f input{width:100%}
+.selecting .prod{cursor:pointer}.prod.selected{outline:3px solid var(--pri)}.prod-check{float:right;width:20px;height:20px;accent-color:var(--pri)}.actionbar{margin:14px 0;padding:12px 14px;border-radius:14px;background:var(--soft)}.check-row{display:flex;gap:12px;flex-wrap:wrap}.check-row label{font-size:14px}
 .ok{color:var(--ok)}.warn{color:var(--warn)}pre{white-space:pre-wrap}
 @media(min-width:900px){
   #beranda.on{min-height:calc(100vh - 180px);display:flex;flex-direction:column;justify-content:center}
@@ -124,20 +125,35 @@ section.on:not(#beranda){padding:12px 0}.grid{grid-template-columns:repeat(auto-
   <div class="row sp" style="margin-top:14px"><button type="button" class="btn" id="quickCancel">Batal</button><button class="btn pri" value="ok">Cari rekomendasi</button></div>
 </form></dialog>
 
+<dialog id="productModal"><form id="productForm">
+  <h3 id="productTitle" style="margin-top:0">Tambah produk</h3><input type="hidden" name="id">
+  <div class="f"><label>Nama</label><input name="nama" required maxlength="120"></div><div class="f"><label>Merek</label><input name="merek" required maxlength="80"></div>
+  <div class="f"><label>Kategori</label><select name="kategori" id="productCategory" required></select></div>
+  <div class="row"><div class="f" style="flex:1"><label>Harga contoh (Rp)</label><input name="harga" type="number" min="0" required></div><div class="f" style="flex:1"><label>Jumlah stok (0 = habis)</label><input name="stok" type="number" min="0" required value="1"></div></div>
+  <div class="f"><label>Jenis kulit</label><div class="check-row"><label><input name="kulit" type="checkbox" value="kering"> Kering</label><label><input name="kulit" type="checkbox" value="normal" checked> Normal</label><label><input name="kulit" type="checkbox" value="berminyak"> Berminyak</label></div></div>
+  <div class="row"><div class="f" style="flex:1"><label>Finish</label><select name="finish"><option>matte</option><option selected>satin</option><option>dewy</option></select></div><div class="f" style="flex:1"><label>Coverage (kosongkan selain complexion)</label><input name="coverage" type="number" min="0" max="10" step="1"></div><div class="f" style="flex:1"><label>Tier</label><select name="tier"><option value="0">0 — budget</option><option value="1" selected>1 — menengah</option><option value="2">2 — premium</option></select></div></div>
+  <div class="f"><label>Undertone</label><div class="check-row"><label><input name="undertone" type="checkbox" value="cool"> Cool</label><label><input name="undertone" type="checkbox" value="neutral" checked> Neutral</label><label><input name="undertone" type="checkbox" value="warm"> Warm</label><label><input name="undertone" type="checkbox" value="semua"> Semua</label></div></div>
+  <div class="row sp" style="margin-top:14px"><button type="button" class="btn" id="productCancel">Batal</button><button class="btn pri">Simpan</button></div>
+</form></dialog>
+
 <script>
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const rp=n=>"Rp"+new Intl.NumberFormat("id-ID").format(Math.round(n));
 const ROUTES=[["beranda","Beranda"],["rekomendasi","Rekomendasi"],["bandingkan","Bandingkan"],["favorit","Favorit"],["metodologi","Metodologi"],["katalog","Katalog"]];
 const S={profil:{},last:null,mode:"hybrid",catalog:null,favs:JSON.parse(localStorage.getItem("gm_favs")||"[]"),cmp:[],method:null,fb:null};
+const CAT={selecting:false,selected:new Set()};
 
 /* ---------- API & koneksi ---------- */
 function banner(t,info){const b=$("#banner");b.textContent=t||"";b.className=info?"info":"";b.style.display=t?"block":"none"}
-async function api(path,opt){
-  try{const r=await fetch(path,{headers:{"Content-Type":"application/json"},...opt});
-    if(!r.ok)throw new Error((await r.json().catch(()=>({}))).detail||r.status);
+async function api(path,opt={}){
+  const headers={"Content-Type":"application/json",...(opt.headers||{})};const key=sessionStorage.getItem("gm_admin_key");if(key)headers["X-Admin-Key"]=key;
+  try{const r=await fetch(path,{...opt,headers});
+    if(!r.ok){const msg=(await r.json().catch(()=>({}))).detail||r.status;
+      if((r.status===401||r.status===403)&&!opt._retried){const pin=prompt("Masukkan PIN admin untuk mengubah katalog:");if(pin!==null){sessionStorage.setItem("gm_admin_key",pin);return api(path,{...opt,_retried:true})}}
+      const e=new Error(msg);e.status=r.status;throw e}
     banner("");return await r.json();
-  }catch(e){banner("Server belum merespons. Coba lagi beberapa saat. ("+e.message+")");throw e}
+  }catch(e){banner(e.status===503?e.message:"Server belum merespons. Coba lagi beberapa saat. ("+e.message+")");throw e}
 }
 async function wake(){for(let i=0;i<8;i++){try{const r=await fetch("/api/health");if(r.ok){banner("");return true}}catch(e){}
   banner("Menghubungkan ke server… (percobaan "+(i+1)+")",true);await new Promise(r=>setTimeout(r,4000))}
@@ -229,14 +245,27 @@ const prodCard=p=>`<div class="prod"><span class="tag">${esc(p.kategori)}</span>
 
 /* ---------- katalog ---------- */
 const CF={q:"",k:"",m:""};
+function productValues(p){return {nama:p.nama,merek:p.merek,kategori:p.kategori,harga:p.harga,stok:p.stok,kulit:p.kulit,coverage:p.coverage,finish:p.finish,undertone:p.undertone,tier:p.tier}}
+function openProductModal(p){const f=$("#productForm"), c=S.catalog;f.reset();$("#productTitle").textContent=p?"Edit produk":"Tambah produk";f.elements.id.value=p?p.id:"";
+  $("#productCategory").innerHTML=c.kategori.map(x=>`<option value="${esc(x.nama)}">${esc(x.nama)}</option>`).join("");
+  if(p){Object.entries(productValues(p)).forEach(([k,v])=>{if(k==="kulit"||k==="undertone")$$(`#productForm [name=${k}]`).forEach(x=>x.checked=v.includes(x.value));else if(f.elements[k])f.elements[k].value=v??""})}
+  $("#productModal").showModal()}
+function catalogCard(p){const checked=CAT.selected.has(p.id)?"checked":"";return `<div class="prod ${CAT.selecting?"selectable "+(checked?"selected":""):""}" data-pid="${esc(p.id)}">${CAT.selecting?`<input class="prod-check" data-select="${esc(p.id)}" type="checkbox" ${checked} aria-label="Pilih ${esc(p.nama)}">`:""}<span class="tag">${esc(p.kategori)}</span><b>${esc(p.nama)}</b><span class="mute">${esc(p.merek)} • ${esc(p.finish)}${p.coverage!==null?" • coverage "+p.coverage+"/10":""}</span><div class="row sp" style="margin-top:8px"><span class="price">${rp(p.harga)}</span><span>${p.stok>0?'<span class="ok">tersedia</span>':'<span class="warn">habis</span>'}</span></div>${CAT.selecting?"":`<div class="row" style="margin-top:6px">${acts(p.id)}</div>`}</div>`}
+function selectedProducts(){return S.catalog.produk.filter(p=>CAT.selected.has(p.id))}
+function resetCatalog(){S.catalog=null;CAT.selected.clear();viewCat()}
 async function viewCat(){const el=$("#katalog"),c=await cat();
   el.innerHTML=`<div class="eyebrow">Semua produk dalam data</div><h1>Katalog makeup</h1><p class="mute">Data contoh untuk prototipe (merek dan harga fiktif). Cek harga di toko sebelum membeli.</p>
   <div class="row"><input id="cq" placeholder="Cari nama, merek, atau kategori" style="flex:1;min-width:200px" value="${esc(CF.q)}"><select id="ck"><option value="">Semua kategori</option>${c.kategori.map(k=>`<option ${CF.k===k.nama?"selected":""}>${esc(k.nama)}</option>`).join("")}</select>
-  <select id="cm"><option value="">Semua harga</option>${[50000,100000,200000].map(v=>`<option value="${v}" ${CF.m==v?"selected":""}>≤ ${rp(v)}</option>`).join("")}</select></div><div class="grid" id="cg" style="margin-top:14px"></div>`;
+  <select id="cm"><option value="">Semua harga</option>${[50000,100000,200000].map(v=>`<option value="${v}" ${CF.m==v?"selected":""}>≤ ${rp(v)}</option>`).join("")}</select><button class="btn pri" id="addProduct">+ Tambah Produk</button><button class="btn" id="pickProducts">${CAT.selecting?"✓ Memilih":"Pilih"}</button></div>${CAT.selecting?`<div class="actionbar row"><b>${CAT.selected.size} dipilih</b><button class="btn" id="editSelected" ${CAT.selected.size!==1?"disabled":""}>Edit</button><button class="btn" id="stockSelected" ${!CAT.selected.size?"disabled":""}>Ubah Stok</button><button class="btn" id="deleteSelected" ${!CAT.selected.size?"disabled":""}>Hapus Terpilih</button><button class="btn" id="cancelPick">Batal</button></div>`:""}<div class="grid ${CAT.selecting?"selecting":""}" id="cg" style="margin-top:14px"></div>`;
   const draw=()=>{CF.q=$("#cq").value;CF.k=$("#ck").value;CF.m=$("#cm").value;
     const l=c.produk.filter(p=>(!CF.k||p.kategori===CF.k)&&(!CF.m||p.harga<=+CF.m)&&(!CF.q||(p.nama+p.merek+p.kategori).toLowerCase().includes(CF.q.toLowerCase())));
-    $("#cg").innerHTML=l.map(prodCard).join("")||'<p class="mute">Tidak ada produk yang cocok.</p>'};
-  ["cq","ck","cm"].forEach(i=>$("#"+i).oninput=draw);draw()}
+    $("#cg").innerHTML=l.map(catalogCard).join("")||'<p class="mute">Tidak ada produk yang cocok.</p>'};
+  ["cq","ck","cm"].forEach(i=>$("#"+i).oninput=draw);$("#addProduct").onclick=()=>openProductModal();$("#pickProducts").onclick=()=>{CAT.selecting=!CAT.selecting;CAT.selected.clear();viewCat()};
+  if(CAT.selecting){$("#cancelPick").onclick=()=>{CAT.selecting=false;CAT.selected.clear();viewCat()};$("#editSelected").onclick=()=>openProductModal(selectedProducts()[0]);$("#stockSelected").onclick=async()=>{const available=confirm("OK = tandai tersedia (stok minimal 1); Batal = tandai habis.");try{await Promise.all(selectedProducts().map(p=>api(`/api/products/${encodeURIComponent(p.id)}`,{method:"PUT",body:JSON.stringify({...productValues(p),stok:available?Math.max(1,p.stok):0})})));banner("Status stok diperbarui.",true);resetCatalog()}catch(e){}};$("#deleteSelected").onclick=async()=>{if(!confirm(`Hapus ${CAT.selected.size} produk terpilih? Produk yang dipakai kasus akan tetap dipertahankan.`))return;try{const r=await api("/api/products/bulk-delete",{method:"POST",body:JSON.stringify({ids:[...CAT.selected]})});banner(`Dihapus: ${r.deleted.length}. ${r.blocked.length?"Tidak dihapus: "+r.blocked.map(x=>x.id+" ("+x.reason+")").join(", "):""}`,true);resetCatalog()}catch(e){}};$("#cg").onclick=e=>{const box=e.target.closest("[data-select]"),card=e.target.closest("[data-pid]");if(!card||(!box&&e.target.closest("button")))return;const id=card.dataset.pid;CAT.selected.has(id)?CAT.selected.delete(id):CAT.selected.add(id);viewCat()}}
+  draw()}
+
+$("#productCancel").onclick=()=>$("#productModal").close();
+$("#productForm").onsubmit=async e=>{e.preventDefault();const f=e.currentTarget, data=Object.fromEntries(new FormData(f));data.harga=+data.harga;data.stok=+data.stok;data.tier=+data.tier;data.coverage=data.coverage===""?null:+data.coverage;data.kulit=$$("#productForm [name=kulit]:checked").map(x=>x.value);data.undertone=$$("#productForm [name=undertone]:checked").map(x=>x.value);try{const id=f.elements.id.value;await api(id?`/api/products/${encodeURIComponent(id)}`:"/api/products",{method:id?"PUT":"POST",body:JSON.stringify(data)});$("#productModal").close();banner(id?"Produk berhasil diperbarui.":"Produk berhasil ditambahkan.",true);resetCatalog()}catch(e){}};
 
 /* ---------- metodologi ---------- */
 async function viewMet(){const el=$("#metodologi");if(!S.method)S.method=await api("/api/method");const m=S.method,h=S.last;

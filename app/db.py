@@ -114,6 +114,61 @@ def load_sources():
                          "catatan": row[4], **(_as_json(row[5]) or {})} for row in cur.fetchall()}
 
 
+_PRODUCT_COLUMNS = "id,nama,merek,kategori,harga,stok,kulit,coverage,finish,undertone,tier"
+
+
+def _product_row(row):
+    return {k: _as_json(v) for k, v in zip(_PRODUCT_COLUMNS.split(","), row)}
+
+
+def create_product(product):
+    """Simpan produk baru dan buat ID P-XX berikutnya di transaksi PostgreSQL."""
+    with connection() as conn, conn.cursor() as cur:
+        cur.execute("SELECT pg_advisory_xact_lock(hashtext('glowmatch_products'))")
+        cur.execute("SELECT COALESCE(MAX(NULLIF(regexp_replace(id, '\\D', '', 'g'), '')::int), 0) + 1 FROM products")
+        product_id = f"P-{cur.fetchone()[0]:02d}"
+        cur.execute(f"""INSERT INTO products ({_PRODUCT_COLUMNS})
+            VALUES (%s,%s,%s,%s,%s,%s,%s::jsonb,%s,%s,%s::jsonb,%s) RETURNING {_PRODUCT_COLUMNS}""",
+                    (product_id, product["nama"], product["merek"], product["kategori"], product["harga"],
+                     product["stok"], json.dumps(product["kulit"]), product["coverage"], product["finish"],
+                     json.dumps(product["undertone"]), product["tier"]))
+        return _product_row(cur.fetchone())
+
+
+def update_product(product_id, product):
+    with connection() as conn, conn.cursor() as cur:
+        cur.execute(f"""UPDATE products SET nama=%s,merek=%s,kategori=%s,harga=%s,stok=%s,kulit=%s::jsonb,
+            coverage=%s,finish=%s,undertone=%s::jsonb,tier=%s WHERE id=%s RETURNING {_PRODUCT_COLUMNS}""",
+                    (product["nama"], product["merek"], product["kategori"], product["harga"], product["stok"],
+                     json.dumps(product["kulit"]), product["coverage"], product["finish"],
+                     json.dumps(product["undertone"]), product["tier"], product_id))
+        row = cur.fetchone()
+        return _product_row(row) if row else None
+
+
+def product_case_references(ids):
+    if not ids:
+        return {}
+    with connection() as conn, conn.cursor() as cur:
+        cur.execute("SELECT product_id, COUNT(*) FROM case_items WHERE product_id = ANY(%s) GROUP BY product_id", (ids,))
+        return dict(cur.fetchall())
+
+
+def delete_products(ids):
+    """Hapus hanya produk yang tidak dipakai case_items; laporkan produk terlindungi."""
+    if not ids:
+        return {"deleted": [], "blocked": {}}
+    with connection() as conn, conn.cursor() as cur:
+        refs = product_case_references(ids)
+        allowed = [pid for pid in ids if pid not in refs]
+        if allowed:
+            cur.execute("DELETE FROM products WHERE id = ANY(%s) RETURNING id", (allowed,))
+            deleted = [row[0] for row in cur.fetchall()]
+        else:
+            deleted = []
+        return {"deleted": deleted, "blocked": refs}
+
+
 def status():
     if not enabled():
         return {"backend": "json", "writable": os.access(os.path.join(os.path.dirname(__file__), "..", "data"), os.W_OK)}

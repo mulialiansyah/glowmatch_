@@ -1,7 +1,8 @@
 """API GlowMatch (FastAPI). Jalankan: uvicorn app.main:app --reload"""
+import os
 from pathlib import Path
 from typing import Optional
-from fastapi import FastAPI, HTTPException
+from fastapi import FastAPI, HTTPException, Header
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
@@ -44,12 +45,115 @@ class FeedbackReq(BaseModel):
     consent: bool = False
 
 
+class ProductInput(BaseModel):
+    nama: str
+    merek: str
+    kategori: str
+    harga: int
+    stok: int
+    kulit: list[str]
+    coverage: Optional[int] = None
+    finish: str
+    undertone: list[str]
+    tier: int
+
+
+class BulkDeleteReq(BaseModel):
+    ids: list[str]
+
+
 def rupiah(n):
     return "Rp" + f"{int(n):,}".replace(",", ".")
 
 
 def label_kulit(v):
     return next(name for lim, name in LABEL_KULIT if v < lim)
+
+
+def _admin_guard(x_admin_key: Optional[str]):
+    expected = os.getenv("ADMIN_KEY", "")
+    if expected and x_admin_key != expected:
+        raise HTTPException(401, "PIN admin diperlukan atau tidak cocok")
+
+
+def _product_payload(req: ProductInput):
+    p = req.model_dump()
+    p["nama"], p["merek"] = p["nama"].strip(), p["merek"].strip()
+    if not p["nama"] or not p["merek"]:
+        raise HTTPException(422, "nama dan merek wajib diisi")
+    if p["kategori"] not in cbr.GRUP:
+        raise HTTPException(422, "kategori produk tidak dikenal")
+    if not (0 <= p["harga"] <= 5_000_000 and 0 <= p["stok"] <= 1_000_000):
+        raise HTTPException(422, "harga atau stok di luar rentang yang diizinkan")
+    if p["tier"] not in (0, 1, 2) or p["finish"] not in ("matte", "satin", "dewy"):
+        raise HTTPException(422, "tier atau finish tidak valid")
+    if not p["kulit"] or any(x not in ("kering", "normal", "berminyak") for x in p["kulit"]):
+        raise HTTPException(422, "kulit harus berisi kering, normal, dan/atau berminyak")
+    if not p["undertone"] or any(x not in ("cool", "neutral", "warm", "semua") for x in p["undertone"]):
+        raise HTTPException(422, "undertone tidak valid")
+    coverage_categories = ("Foundation", "BB/CC/Cushion", "Concealer")
+    if p["kategori"] in coverage_categories:
+        if p["coverage"] is None or not 0 <= p["coverage"] <= 10:
+            raise HTTPException(422, "coverage 0–10 wajib untuk kategori complexion")
+    elif p["coverage"] is not None:
+        raise HTTPException(422, "coverage harus kosong untuk kategori ini")
+    return p
+
+
+def _writable_storage():
+    status = cbr.storage_status()
+    if not status["writable"]:
+        raise HTTPException(503, "Penyimpanan sedang read-only: database belum terhubung atau berkas katalog tidak dapat ditulis.")
+
+
+@app.post("/api/products", status_code=201)
+def create_product(req: ProductInput, x_admin_key: Optional[str] = Header(None)):
+    _admin_guard(x_admin_key)
+    _writable_storage()
+    try:
+        return cbr.create_product(_product_payload(req))
+    except RuntimeError:
+        raise HTTPException(503, "Penyimpanan sedang read-only.")
+    except Exception:
+        raise HTTPException(503, "Database belum terhubung; penyimpanan sedang read-only.")
+
+
+@app.put("/api/products/{product_id}")
+def update_product(product_id: str, req: ProductInput, x_admin_key: Optional[str] = Header(None)):
+    _admin_guard(x_admin_key)
+    _writable_storage()
+    try:
+        result = cbr.update_product(product_id, _product_payload(req))
+    except RuntimeError:
+        raise HTTPException(503, "Penyimpanan sedang read-only.")
+    except Exception:
+        raise HTTPException(503, "Database belum terhubung; penyimpanan sedang read-only.")
+    if not result:
+        raise HTTPException(404, "Produk tidak ditemukan")
+    return result
+
+
+def _delete_product_ids(ids, x_admin_key):
+    _admin_guard(x_admin_key)
+    _writable_storage()
+    if not ids:
+        raise HTTPException(422, "ids tidak boleh kosong")
+    try:
+        return cbr.delete_products(ids)
+    except RuntimeError:
+        raise HTTPException(503, "Penyimpanan sedang read-only.")
+    except Exception:
+        raise HTTPException(503, "Database belum terhubung; penyimpanan sedang read-only.")
+
+
+@app.delete("/api/products/{product_id}")
+def delete_product(product_id: str, x_admin_key: Optional[str] = Header(None)):
+    return _delete_product_ids([product_id], x_admin_key)
+
+
+@app.post("/api/products/bulk-delete")
+def bulk_delete_products(req: BulkDeleteReq, x_admin_key: Optional[str] = Header(None)):
+    return _delete_product_ids(req.ids, x_admin_key)
 
 
 @app.get("/api/health")

@@ -76,6 +76,87 @@ def storage_status():
     return status
 
 
+def _write_products(records):
+    """Ganti katalog JSON secara atomik; pemanggil wajib memegang _lock."""
+    fd, tmp_path = tempfile.mkstemp(prefix=".products-", suffix=".json", dir=DATA, text=True)
+    try:
+        with os.fdopen(fd, "w", encoding="utf-8") as f:
+            json.dump(records, f, ensure_ascii=False, indent=1)
+            f.flush()
+            os.fsync(f.fileno())
+        os.replace(tmp_path, PRODUCTS_FILE)
+    except OSError:
+        try:
+            os.unlink(tmp_path)
+        except OSError:
+            pass
+        raise
+
+
+def refresh_products_from_json():
+    global PRODUCTS, BY_ID
+    PRODUCTS = _load(PRODUCTS_FILE, [])
+    BY_ID = {p["id"]: p for p in PRODUCTS}
+
+
+def create_product(product):
+    with _lock:
+        if db.enabled():
+            product = db.create_product(product)
+            refresh_from_storage()
+            return product
+        used = {p["id"] for p in PRODUCTS}
+        next_id = max((int(pid[2:]) for pid in used if pid.startswith("P-") and pid[2:].isdigit()), default=0) + 1
+        product = {"id": f"P-{next_id:02d}", **product}
+        try:
+            _write_products(PRODUCTS + [product])
+        except OSError as exc:
+            raise RuntimeError("storage_read_only") from exc
+        refresh_products_from_json()
+        return product
+
+
+def update_product(product_id, product):
+    with _lock:
+        if db.enabled():
+            saved = db.update_product(product_id, product)
+            if saved:
+                refresh_from_storage()
+            return saved
+        if product_id not in BY_ID:
+            return None
+        records = [{"id": p["id"], **product} if p["id"] == product_id else p for p in PRODUCTS]
+        try:
+            _write_products(records)
+        except OSError as exc:
+            raise RuntimeError("storage_read_only") from exc
+        refresh_products_from_json()
+        return BY_ID[product_id]
+
+
+def delete_products(ids):
+    """Jangan hapus produk yang masih dipakai kasus agar CBR tetap konsisten."""
+    ids = list(dict.fromkeys(ids))
+    with _lock:
+        if db.enabled():
+            result = db.delete_products(ids)
+            refresh_from_storage()
+        else:
+            refs = {pid: sum(pid in case["paket"] for case in CASES) for pid in ids}
+            blocked = {pid: count for pid, count in refs.items() if count}
+            allowed = [pid for pid in ids if pid in BY_ID and pid not in blocked]
+            try:
+                _write_products([p for p in PRODUCTS if p["id"] not in allowed])
+            except OSError as exc:
+                raise RuntimeError("storage_read_only") from exc
+            refresh_products_from_json()
+            result = {"deleted": allowed, "blocked": blocked}
+        return {"deleted": result["deleted"],
+                "blocked": [{"id": pid, "case_count": count,
+                             "reason": f"Masih dipakai di {count} kasus; ubah stok menjadi habis."}
+                            for pid, count in result["blocked"].items()]}
+
+
 def source_summary():
     """Ringkasan asal kasus tanpa mengekspos identitas responden."""
     if db.enabled():
