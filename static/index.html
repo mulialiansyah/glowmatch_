@@ -59,6 +59,20 @@ dialog{border:1px solid var(--line);border-radius:18px;background:var(--card);co
   dialog{padding:18px;width:calc(100% - 24px)}
 }
 @media(max-width:380px){.hero h1{font-size:32px}.chips{gap:6px}.chip{padding:7px 9px;font-size:12px}main{padding-left:12px;padding-right:12px}}
+
+/* App shell: dashboard desktop + bottom navigation mobile */
+:root{--bg:#d8d0c8;--card:#fffdfa;--ink:#171719;--mute:#77716c;--line:#ece6df;--pri:#ff9b68;--pri-ink:#211d1a;--soft:#fff0e8;--ok:#39845e;--warn:#ca6d2d;--shadow:0 15px 35px #3c302519}
+[data-theme=dark]{--bg:#242321;--card:#302e2c;--ink:#fffaf5;--mute:#c3b9b1;--line:#48433f;--pri:#ffad7d;--pri-ink:#251b15;--soft:#4a382f;--ok:#8bd3a7;--warn:#ffc083}
+body{background:var(--bg);letter-spacing:-.015em}header{max-width:1240px;margin:18px auto 0;border:0;border-radius:22px;padding:12px 22px;background:var(--card);box-shadow:var(--shadow);backdrop-filter:none}.logo i{background:var(--pri);color:var(--pri-ink)}nav button.on{background:var(--ink);color:var(--card)}nav button:hover{color:var(--ink)}.btn.pri{background:var(--pri);border-color:var(--pri);color:var(--pri-ink)}
+main{max-width:1240px;padding:22px 22px 105px}.card,.prod{border:0;border-radius:22px;box-shadow:var(--shadow)}.prod:hover{border-color:transparent;transform:translateY(-4px)}input,select{border:0;background:var(--card);box-shadow:0 3px 10px #33261a0d}.tag{background:var(--soft);color:#a9532e}.eyebrow{color:#c46a42}.heart{color:#df7045}.bar>div{background:var(--pri)}
+#mobileNav{display:none}.beauty-hero{background:var(--card);border-radius:32px;min-height:600px;box-shadow:var(--shadow)}.beauty-hero:before{background:linear-gradient(145deg,#272625,#131313);inset:76px 28px 28px}.beauty-copy .eyebrow{color:#ffb38c}.beauty-copy h1{font-size:clamp(50px,7vw,96px)}.beauty-cta b{background:var(--pri);color:var(--pri-ink)}.beauty-stats,.beauty-benefits{color:#fff6f0}
+section.on:not(#beranda){padding:12px 0}.grid{grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:16px}.prod{background:var(--card);padding:18px}.row.sp{gap:18px}.scroll{background:var(--card);border-radius:22px}.scroll.card{padding:18px}
+@media(min-width:701px){#beranda.on{display:block;min-height:auto}.hero{max-width:1160px}.beauty-hero{min-height:610px}.beauty-copy{padding-top:52px}section.on:not(#beranda){max-width:none;margin:0}.card.scroll{padding:20px}.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){
+  body{background:var(--bg);padding-bottom:76px}header{position:relative;margin:0;border-radius:0;padding:13px 18px;box-shadow:none;background:var(--card)}header nav{display:none}.logo small{display:block;font-size:10px}#theme{display:none}main{padding:14px 14px 105px}
+  #mobileNav{position:fixed;display:flex;align-items:center;justify-content:space-around;gap:2px;z-index:12;left:10px;right:10px;bottom:max(10px,env(safe-area-inset-bottom));height:65px;border-radius:21px;background:#232323;box-shadow:0 12px 32px #20150c55;padding:5px}.mobile-tab{flex:1;height:53px;border:0;border-radius:16px;background:transparent;color:#f7f1eb;font:inherit;font-size:9px;cursor:pointer;display:grid;place-items:center;gap:1px}.mobile-tab i{font-style:normal;font-size:19px}.mobile-tab.on{background:var(--pri);color:#1e1b18;font-weight:800}
+  .composer{bottom:76px;padding:10px 12px;background:linear-gradient(transparent,var(--bg) 35%)}.composer form{box-shadow:0 8px 22px #31251a33}.beauty-hero{min-height:600px;border-radius:25px;margin:0 0 18px;padding:14px}.beauty-hero:before{inset:55px 12px 14px;border-radius:21px}.beauty-copy{padding:38px 24px}.beauty-copy h1{font-size:50px}.beauty-copy p{max-width:175px}.product-stage{transform:translateX(-46%) scale(.72)}.beauty-benefits{right:20px;bottom:79px}.beauty-stats{bottom:25px;left:24px}.chips{padding:0 3px}.chip{background:var(--card);border:0;box-shadow:0 6px 14px #3b2c2014}.card{border-radius:19px}.scroll{border-radius:19px}.scroll.card{padding:14px}.prod{border-radius:19px}.grid{grid-template-columns:1fr}.row{gap:9px}
+}
 </style>
 </head>
 <body>
@@ -98,6 +112,7 @@ dialog{border:1px solid var(--line);border-radius:18px;background:var(--card);co
 </main>
 
 <div class="composer" id="composer"><form id="chatForm"><input id="msg" autocomplete="off" placeholder="Ceritakan kebutuhanmu, misalnya: kulit berminyak buat kuliah budget 300 ribu"><button class="send" aria-label="Kirim">➤</button></form></div>
+<nav id="mobileNav" aria-label="Navigasi utama"></nav>
 
 <dialog id="quick"><form method="dialog" id="quickForm">
   <h3 style="margin-top:0">Pilih cepat</h3>
@@ -130,9 +145,12 @@ async function wake(){for(let i=0;i<8;i++){try{const r=await fetch("/api/health"
 
 /* ---------- navigasi ---------- */
 $("#nav").innerHTML=ROUTES.map(([k,t])=>`<button data-r="${k}">${t}${k==="favorit"?` <span class="tag" id="favCount">${S.favs.length}</span>`:""}</button>`).join("");
+const MICON={beranda:"⌂",rekomendasi:"✦",bandingkan:"⇄",favorit:"♡",metodologi:"i",katalog:"▦"};
+$("#mobileNav").innerHTML=ROUTES.map(([k,t])=>`<button class="mobile-tab" data-r="${k}"><i>${MICON[k]}</i><span>${t}</span></button>`).join("");
 $("#nav").onclick=e=>{const b=e.target.closest("button");if(b)location.hash=b.dataset.r};
+$("#mobileNav").onclick=e=>{const b=e.target.closest("button");if(b)location.hash=b.dataset.r};
 function route(){const r=(location.hash||"#beranda").slice(1);const k=ROUTES.some(x=>x[0]===r)?r:"beranda";
-  $$("section").forEach(s=>s.classList.toggle("on",s.id===k));$$("#nav button").forEach(b=>b.classList.toggle("on",b.dataset.r===k));
+  $$("section").forEach(s=>s.classList.toggle("on",s.id===k));$$("#nav button,#mobileNav button").forEach(b=>b.classList.toggle("on",b.dataset.r===k));
   $("#composer").style.display=k==="beranda"?"block":"none";
   ({rekomendasi:viewRec,bandingkan:viewCmp,favorit:viewFav,metodologi:viewMet,katalog:viewCat}[k]||(()=>{}))();scrollTo(0,0)}
 addEventListener("hashchange",route);
