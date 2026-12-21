@@ -96,7 +96,7 @@ glowmatch/
 │   ├── fuzzy.py      # Fuzzifikasi dan inferensi Sugeno
 │   └── cbr.py        # Siklus CBR dan penyusunan paket produk
 ├── data/
-│   ├── products.json # Katalog 57 produk contoh
+│   ├── products.json # Katalog 77 produk sintetis
 │   ├── cases.json    # Basis 120 kasus awal sintetis
 │   └── data_sources.json # Metadata asal data
 ├── static/

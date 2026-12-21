@@ -6,7 +6,7 @@ GlowMatch adalah alat bantu memilih paket makeup untuk demo akademik, bukan peni
 
 ## Data sintetis dan risiko bias
 
-Basis awal berisi 120 kasus sintetis dari `make_data.py`, serta 57 produk fiktif. Data ini berguna untuk menguji alur sistem, namun pola preferensinya berasal dari aturan generator dan katalog yang terbatas. Hasil evaluasi baseline vs hybrid hanya menunjukkan perilaku teknis pada data tersebut; hasilnya tidak boleh digeneralisasi sebagai representasi semua warna kulit, kondisi kulit, kemampuan ekonomi, atau preferensi pengguna Indonesia.
+Basis data berisi 120 kasus sintetis dari `make_data.py`, serta 77 produk fiktif/sintetis. Data ini berguna untuk menguji alur sistem, namun pola preferensinya berasal dari aturan generator dan katalog yang terbatas. Hasil evaluasi baseline vs hybrid hanya menunjukkan perilaku teknis pada data tersebut; hasilnya tidak boleh digeneralisasi sebagai representasi semua warna kulit, kondisi kulit, kemampuan ekonomi, atau preferensi pengguna Indonesia.
 
 Mitigasi: gunakan survei yang beragam dan anonim setelah memperoleh consent, beri label `survey_anonim` pada kasus tersebut, lakukan audit distribusi atribut/rating, dan laporkan proporsi setiap sumber data. Metadata sumber dipisahkan di `data/data_sources.json`.
 

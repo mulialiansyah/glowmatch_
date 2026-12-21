@@ -3,7 +3,7 @@
   "label": "Data sintetis",
   "jenis": "synthetic",
   "dapat_dipakai_untuk": "demo dan pengujian teknis",
-  "catatan": "Dibuat oleh make_data.py; tidak mewakili preferensi pengguna nyata."
+  "catatan": "Katalog dan kasus adalah data contoh sintetis: basis awal dibuat oleh make_data.py dan katalog juga mencakup tambahan sintetis yang dikurasi manual. Tidak mewakili preferensi pengguna nyata atau harga pasar."
  },
  "survey_anonim": {
   "label": "Survei anonim",

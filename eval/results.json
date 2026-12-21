@@ -15,17 +15,17 @@
     {
       "mode": "cbr",
       "test_cases": 24,
-      "precision_at_3": 0.8194,
+      "precision_at_3": 0.5694,
       "budget_compliance": 0.9583,
-      "avg_product_score": 0.8193,
+      "avg_product_score": 0.8213,
       "avg_top_case_similarity": 0.9417
     },
     {
       "mode": "hybrid",
       "test_cases": 24,
-      "precision_at_3": 0.8889,
+      "precision_at_3": 0.7083,
       "budget_compliance": 0.9583,
-      "avg_product_score": 0.77,
+      "avg_product_score": 0.7744,
       "avg_top_case_similarity": 0.7894
     }
   ]

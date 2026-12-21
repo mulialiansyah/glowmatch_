@@ -12,7 +12,7 @@ UAS Kecerdasan Artifisial 2026 • Topik 04 Intelligent Retail Recommendation
    ```
 3. Buka http://127.0.0.1:8000 di browser.
 
-Data contoh sudah disertakan: **57 produk** (`data/products.json`) dan **120 kasus sintetis** (`data/cases.json`). Metadata asal data tersedia di `data/data_sources.json`; aplikasi saat ini memakai JSON lokal, bukan database server.
+Data contoh sudah disertakan: **77 produk sintetis** (`data/products.json`) dan **120 kasus sintetis** (`data/cases.json`). Metadata asal data tersedia di `data/data_sources.json`; aplikasi saat ini memakai JSON lokal, bukan database server.
 Untuk deploy, set `DATABASE_URL` (PostgreSQL/Neon) lalu jalankan `python seed_db.py`; tanpa variabel itu aplikasi tetap memakai JSON lokal.
 Untuk membuat ulang data contoh: `python make_data.py`.
 
