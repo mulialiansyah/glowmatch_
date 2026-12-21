@@ -8,7 +8,7 @@
 :root{--bg:#fdf6f9;--card:#fff;--ink:#2b1b24;--mute:#7a6671;--line:#efdbe5;--pri:#ad1457;--pri-ink:#fff;--soft:#fce4ec;--ok:#2e7d32;--warn:#e65100;--err-bg:#fdecea;--err:#b3261e}
 [data-theme=dark]{--bg:#17101a;--card:#221823;--ink:#f6e8ef;--mute:#b79eab;--line:#3a2a3a;--pri:#f48fb1;--pri-ink:#2b1020;--soft:#3a1d2c;--ok:#81c784;--warn:#ffb74d;--err-bg:#3d1f1f;--err:#ffb4ab}
 *{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
-header{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:12px;padding:10px 20px;flex-wrap:wrap}
+header{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:12px;padding:10px 28px 10px 20px;flex-wrap:wrap}
 .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px}.logo small{display:block;font-weight:400;font-size:12px;color:var(--mute)}
 .logo i{font-style:normal;width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,#ec407a,#7e57c2);display:grid;place-items:center;color:#fff}
 nav{display:flex;gap:4px;flex:1 1 460px;min-width:0;justify-content:center;flex-wrap:wrap}
@@ -35,7 +35,7 @@ input,select{font:inherit;padding:9px 12px;border-radius:10px;border:1px solid v
 dialog{border:1px solid var(--line);border-radius:18px;background:var(--card);color:var(--ink);max-width:460px;width:92%}dialog::backdrop{background:#0006}
 .f{display:grid;gap:4px;margin:10px 0}.f label{font-size:13px;color:var(--mute)}.f select,.f input{width:100%}
 .ok{color:var(--ok)}.warn{color:var(--warn)}pre{white-space:pre-wrap}
-@media(max-width:640px){header{padding:10px 12px}.hero h1{font-size:32px}nav{justify-content:flex-start;flex-basis:100%;order:3}#theme{margin-left:auto}}
+@media(max-width:640px){header{padding:10px 16px 10px 12px}.hero h1{font-size:32px}nav{justify-content:flex-start;flex-basis:100%;order:3}#theme{margin-left:auto}}
 </style>
 </head>
 <body>
@@ -147,14 +147,14 @@ const LBL={kulit:"Kulit",coverage:"Coverage",budget:"Budget",undertone:"Underton
 function viewRec(){const el=$("#rekomendasi"),h=S.last;
   if(!h){el.innerHTML=`<div class="eyebrow">Pilihan untukmu</div><h1>Paket makeup yang cocok</h1><p class="mute">Belum ada hasil. Ceritakan kebutuhan dan budgetmu di Beranda, lalu tampilkan rekomendasinya.</p><a class="btn pri" href="#beranda" style="text-decoration:none">Ke Beranda</a>`;return}
   const p=h.profil;
-  el.innerHTML=`<div class="eyebrow">Pilihan untukmu</div><h1>Paket makeup yang cocok</h1>
+  el.innerHTML=`<div class="eyebrow">Pilihan untukmu</div><h1>Paket makeup yang cocok</h1><p class="mute">Kami memilih produk yang paling pas dengan kulit, kebutuhan, dan budgetmu.</p>
   <div class="row sp"><div>${Object.entries({kulit:p.kulit,coverage:p.coverage,budget:rp(p.budget),undertone:p.undertone,kebutuhan:p.kebutuhan}).map(([k,v])=>`<span class="tag">${LBL[k]}: ${esc(v)}</span>`).join("")}</div>
-  <label class="mute">Mode: <select id="modeSel"><option value="hybrid">CBR + Fuzzy (usulan)</option><option value="cbr">CBR saja (baseline)</option></select></label></div>
+  <label class="mute">Cara pilih: <select id="modeSel"><option value="hybrid">Pintar & fleksibel (CBR + Fuzzy)</option><option value="cbr">Sederhana / pembanding (CBR saja)</option></select></label></div>
   <div class="card"><div class="row sp"><div><span class="mute">Total</span><br><b style="font-size:26px">${rp(h.total)}</b> <span class="${h.sesuai_budget?"ok":"warn"}">${h.sesuai_budget?"✓ sesuai budget":"⚠ melebihi budget"}</span></div><div class="mute">Budget ${rp(h.budget)} • ${h.paket.length} produk</div></div></div>
   ${h.catatan.map(c=>`<div class="card warn">${esc(c)}</div>`).join("")}
   <div class="card scroll"><table><thead><tr><th>Kategori</th><th>Produk</th><th>Harga</th><th>Kenapa dipilih</th><th></th></tr></thead><tbody>
   ${h.paket.map(i=>`<tr><td><b>${esc(i.kategori)}</b><br><span class="mute" style="font-size:12px">${esc(i.grup)}</span></td><td>${esc(i.nama)}<br><span class="mute" style="font-size:12px">${esc(i.merek)}</span></td><td class="price">${rp(i.harga)}</td>
-  <td>${i.alasan.length?i.alasan.map(a=>`<span class="tag">${esc(a)}</span>`).join(""):'<span class="mute">kelas harga sesuai budget</span>'}<div class="bar" title="Skor kecocokan ${i.skor}"><div style="width:${Math.round(i.skor*100)}%"></div></div><span class="mute" style="font-size:12px">skor ${i.skor} • dari ${i.sumber==="kasus"?"kasus mirip":"penilaian katalog"}</span></td><td style="white-space:nowrap">${acts(i.id)}</td></tr>`).join("")}</tbody></table></div>
+  <td>${i.alasan.length?i.alasan.map(a=>`<span class="tag">${esc(a)}</span>`).join(""):'<span class="mute">kelas harga sesuai budget</span>'}<div class="bar" title="Skor kecocokan ${i.skor}"><div style="width:${Math.round(i.skor*100)}%"></div></div><span class="mute" style="font-size:12px">skor ${i.skor} • ${i.sumber==="kasus"?"mirip pilihan pengguna lain":"paling cocok di katalog"}</span></td><td style="white-space:nowrap">${acts(i.id)}</td></tr>`).join("")}</tbody></table></div>
   ${h.revisi.length?`<h2>Penyesuaian (Revise)</h2><div class="card">${h.revisi.map(r=>`<div>• ${esc(r)}</div>`).join("")}</div>`:""}
   <h2>Kasus mirip yang dipakai (CBR)</h2><div class="card scroll"><table><thead><tr><th>Kasus</th><th>Kemiripan</th><th>Profil</th><th>Rating</th><th>Dipakai</th></tr></thead><tbody>
   ${h.kasus_mirip.map(c=>`<tr><td>${esc(c.id)}</td><td>${(c.sim*100).toFixed(1)}%</td><td class="mute">kulit ${c.profil.kulit}, cov ${c.profil.coverage}, ${rp(c.profil.budget)}, ${esc(c.profil.undertone)}, ${esc(c.profil.kebutuhan)}</td><td>${c.rating}/5</td><td>${c.dipakai?"✓":"—"}</td></tr>`).join("")}</tbody></table></div>
@@ -191,14 +191,14 @@ async function viewCat(){const el=$("#katalog"),c=await cat();
 async function viewMet(){const el=$("#metodologi");if(!S.method)S.method=await api("/api/method");const m=S.method,h=S.last;
   const sets=Object.entries(m.himpunan_fuzzy).map(([v,s])=>`<tr><td><b>${v}</b></td><td>${Object.entries(s).map(([k,p])=>`<span class="tag">${k}: trapesium(${p.map(n=>n>=1000?rp(n):n).join(", ")})</span>`).join("")}</td></tr>`).join("");
   el.innerHTML=`<div class="eyebrow">Cara kerja</div><h1>Metodologi</h1>
-  <p class="mute">GlowMatch memakai dua metode AI: <b>Fuzzy Logic</b> untuk mengubah input yang tidak tegas menjadi nilai terukur, dan <b>Case-Based Reasoning (CBR)</b> untuk memakai pengalaman kasus mirip. Basis saat ini: ${m.jumlah_kasus} kasus dan ${m.jumlah_produk} produk (kasus awal bersifat contoh/sintetis dan bertambah lewat penilaian pengguna).</p>
-  <h2>1. Fuzzy Logic</h2><div class="card scroll"><p>Fuzzifikasi: nilai kulit (0–10), coverage (0–10), dan budget (Rp) diubah menjadi derajat keanggotaan himpunan berikut.</p><table><tbody>${sets}</tbody></table>
-  <p>Inferensi (Sugeno): kering → matte 0, normal → 0,5, berminyak → 1. Hasilnya dipakai untuk menilai finish produk (matte/dewy). Budget hemat/menengah/premium → preferensi kelas harga 0/0,5/1.</p></div>
-  <h2>2. CBR</h2><div class="card"><ol><li><b>Retrieve</b>: hitung Sim(q,c) = Σ(wᵢ·simᵢ)/Σwᵢ. Bobot: ${Object.entries(m.bobot).map(([k,v])=>`${k} ${v}`).join(", ")}. Ambil k = ${m.k} kasus teratas dengan kemiripan ≥ ${m.min_sim}.</li>
-  <li><b>Reuse</b>: ambil produk dari paket kasus mirip (voting berbobot kemiripan).</li><li><b>Revise</b>: ganti produk yang stoknya habis, kurang cocok, atau melebihi budget, dan susun urutan rutinitas.</li>
-  <li><b>Retain</b>: simpan kasus baru bila rating ≥ 4 dan pengguna setuju.</li></ol></div>
+  <p class="mute">GlowMatch melihat kondisi kulit, kebutuhan, dan budgetmu untuk memilih produk yang pas. Sistem memakai Fuzzy Logic agar pilihan lebih lentur, lalu membandingkannya dengan pengalaman pengguna yang mirip (Case-Based Reasoning/CBR). Saat ini ada ${m.jumlah_kasus} contoh kasus dan ${m.jumlah_produk} produk; kasus awal masih data contoh/sintetis.</p>
+  <h2>1. Menilai kebutuhanmu (Fuzzy Logic)</h2><div class="card scroll"><p>Angka kulit, coverage, dan budget diterjemahkan menjadi tingkat kecocokan. Jadi, kondisi yang berada di tengah tetap bisa mendapat pilihan yang fleksibel.</p><table><tbody>${sets}</tbody></table>
+  <p>Contohnya, kulit yang lebih berminyak akan lebih cocok dengan finish matte. Budget juga membantu sistem memilih kelas harga yang sesuai.</p></div>
+  <h2>2. Belajar dari pilihan yang mirip (CBR)</h2><div class="card"><ol><li><b>Retrieve</b>: cari hingga ${m.k} pilihan pengguna sebelumnya yang paling mirip. Yang dibandingkan adalah kulit, coverage, budget, undertone, dan kebutuhan.</li>
+  <li><b>Reuse</b>: jadikan produk dari pilihan yang mirip sebagai referensi.</li><li><b>Revise</b>: ganti produk yang stoknya habis, kurang cocok, atau membuat total terlalu mahal.</li>
+  <li><b>Retain</b>: simpan pilihan baru jika pengguna setuju dan memberi rating minimal 4.</li></ol></div>
   <h2>3. Hasil terakhirmu</h2>${h?`<div class="card"><p>Keanggotaan fuzzy:</p>${Object.entries(h.fuzzy.keanggotaan).map(([v,mm])=>`<div style="margin:6px 0"><b>${v}</b> ${Object.entries(mm).map(([k,x])=>`<div class="row"><span style="width:90px">${k}</span><div class="bar" style="flex:1"><div style="width:${x*100}%"></div></div><span>${x.toFixed(2)}</span></div>`).join("")}</div>`).join("")}
-  <p>Preferensi matte = <b>${h.fuzzy.matte}</b>, preferensi kelas harga = <b>${h.fuzzy.tier}</b> (mode: ${h.mode==="hybrid"?"CBR + Fuzzy":"CBR saja"}).</p>
+  <p>Kecenderungan finish matte: <b>${h.fuzzy.matte}</b>; kecocokan kelas harga: <b>${h.fuzzy.tier}</b> (cara pilih: ${h.mode==="hybrid"?"Pintar & fleksibel":"Sederhana / pembanding"}).</p>
   <div class="scroll"><table><thead><tr><th>Kasus</th>${Object.keys(m.bobot).map(k=>`<th>sim ${k}</th>`).join("")}<th>Total</th></tr></thead><tbody>${h.kasus_mirip.map(c=>`<tr><td>${esc(c.id)}</td>${Object.keys(m.bobot).map(k=>`<td>${c.detail[k]}</td>`).join("")}<td><b>${c.sim}</b></td></tr>`).join("")}</tbody></table></div></div>`:'<p class="mute">Belum ada rekomendasi. Coba dulu di Beranda.</p>'}`}
 
 route();wake();
