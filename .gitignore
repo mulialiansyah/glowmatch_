@@ -1,0 +1,8 @@
+.venv/
+.venv-1/
+.env
+.env.*
+.qodo/
+__pycache__/
+*.py[cod]
+.pytest_cache/

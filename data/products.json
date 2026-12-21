@@ -1,0 +1,1101 @@
+[
+ {
+  "id": "P-01",
+  "nama": "Pore Blur Primer",
+  "merek": "Kirana",
+  "kategori": "Primer",
+  "harga": 45000,
+  "stok": 12,
+  "kulit": [
+   "normal",
+   "berminyak"
+  ],
+  "coverage": null,
+  "finish": "matte",
+  "undertone": [
+   "semua"
+  ],
+  "tier": 0
+ },
+ {
+  "id": "P-02",
+  "nama": "Smooth Base Primer",
+  "merek": "Velvet Co",
+  "kategori": "Primer",
+  "harga": 95000,
+  "stok": 6,
+  "kulit": [
+   "kering",
+   "normal",
+   "berminyak"
+  ],
+  "coverage": null,
+  "finish": "satin",
+  "undertone": [
+   "semua"
+  ],
+  "tier": 1
+ },
+ {
+  "id": "P-03",
+  "nama": "Hydra Glow Primer",
+  "merek": "Aurelle",
+  "kategori": "Primer",
+  "harga": 185000,
+  "stok": 22,
+  "kulit": [
+   "kering",
+   "normal"
+  ],
+  "coverage": null,
+  "finish": "dewy",
+  "undertone": [
+   "semua"
+  ],
+  "tier": 2
+ },
+ {
+  "id": "P-04",
+  "nama": "Matte Liquid Foundation",
+  "merek": "Kirana",
+  "kategori": "Foundation",
+  "harga": 65000,
+  "stok": 20,
+  "kulit": [
+   "normal",
+   "berminyak"
+  ],
+  "coverage": 7,
+  "finish": "matte",
+  "undertone": [
+   "neutral",
+   "warm"
+  ],
+  "tier": 0
+ },
+ {
+  "id": "P-05",
+  "nama": "Skin Fit Foundation",
+  "merek": "Velvet Co",
+  "kategori": "Foundation",
+  "harga": 150000,
+  "stok": 0,
+  "kulit": [
+   "kering",
+   "normal",
+   "berminyak"
+  ],
+  "coverage": 6,
+  "finish": "satin",
+  "undertone": [
+   "cool",
+   "neutral",
+   "warm"
+  ],
+  "tier": 1
+ },
+ {
+  "id": "P-06",
+  "nama": "Luminous Serum Foundation",
+  "merek": "Aurelle",
+  "kategori": "Foundation",
+  "harga": 320000,
+  "stok": 19,
+  "kulit": [
+   "kering",
+   "normal"
+  ],
+  "coverage": 5,
+  "finish": "dewy",
+  "undertone": [
+   "cool",
+   "neutral"
+  ],
+  "tier": 2
+ },
+ {
+  "id": "P-07",
+  "nama": "BB Cream Oil Control",
+  "merek": "Kirana",
+  "kategori": "BB/CC/Cushion",
+  "harga": 40000,
+  "stok": 13,
+  "kulit": [
+   "normal",
+   "berminyak"
+  ],
+  "coverage": 4,
+  "finish": "matte",
+  "undertone": [
+   "neutral",
+   "warm"
+  ],
+  "tier": 0
+ },
+ {
+  "id": "P-08",
+  "nama": "CC Cushion Natural",
+  "merek": "Velvet Co",
+  "kategori": "BB/CC/Cushion",
+  "harga": 110000,
+  "stok": 11,
+  "kulit": [
+   "kering",
+   "normal",
+   "berminyak"
+  ],
+  "coverage": 5,
+  "finish": "satin",
+  "undertone": [
+   "cool",
+   "neutral",
+   "warm"
+  ],
+  "tier": 1
+ },
+ {
+  "id": "P-09",
+  "nama": "Dewy Cushion SPF",
+  "merek": "Aurelle",
+  "kategori": "BB/CC/Cushion",
+  "harga": 245000,
+  "stok": 39,
+  "kulit": [
+   "kering",
+   "normal"
+  ],
+  "coverage": 4,
+  "finish": "dewy",
+  "undertone": [
+   "cool",
+   "neutral",
+   "warm"
+  ],
+  "tier": 2
+ },
+ {
+  "id": "P-10",
+  "nama": "Spot Cover Concealer",
+  "merek": "Kirana",
+  "kategori": "Concealer",
+  "harga": 35000,
+  "stok": 10,
+  "kulit": [
+   "normal",
+   "berminyak"
+  ],
+  "coverage": 8,
+  "finish": "matte",
+  "undertone": [
+   "neutral",
+   "warm"
+  ],
+  "tier": 0
+ },
+ {
+  "id": "P-11",
+  "nama": "Creamy Concealer",
+  "merek": "Velvet Co",
+  "kategori": "Concealer",
+  "harga": 90000,
+  "stok": 32,
+  "kulit": [
+   "kering",
+   "normal",
+   "berminyak"
+  ],
+  "coverage": 7,
+  "finish": "satin",
+  "undertone": [
+   "cool",
+   "neutral",
+   "warm"
+  ],
+  "tier": 1
+ },
+ {
+  "id": "P-12",
+  "nama": "Brightening Concealer",
+  "merek": "Aurelle",
+  "kategori": "Concealer",
+  "harga": 175000,
+  "stok": 7,
+  "kulit": [
+   "kering",
+   "normal"
+  ],
+  "coverage": 5,
+  "finish": "dewy",
+  "undertone": [
+   "cool",
+   "neutral"
+  ],
+  "tier": 2
+ },
+ {
+  "id": "P-13",
+  "nama": "Oil Control Loose Powder",
+  "merek": "Kirana",
+  "kategori": "Bedak",
+  "harga": 40000,
+  "stok": 6,
+  "kulit": [
+   "normal",
+   "berminyak"
+  ],
+  "coverage": null,
+  "finish": "matte",
+  "undertone": [
+   "semua"
+  ],
+  "tier": 0
+ },
+ {
+  "id": "P-14",
+  "nama": "Compact Powder Soft",
+  "merek": "Velvet Co",
+  "kategori": "Bedak",
+  "harga": 85000,
+  "stok": 10,
+  "kulit": [
+   "kering",
+   "normal",
+   "berminyak"
+  ],
+  "coverage": null,
+  "finish": "satin",
+  "undertone": [
+   "semua"
+  ],
+  "tier": 1
+ },
+ {
+  "id": "P-15",
+  "nama": "Translucent Setting Powder",
+  "merek": "Aurelle",
+  "kategori": "Bedak",
+  "harga": 195000,
+  "stok": 18,
+  "kulit": [
+   "kering",
+   "normal",
+   "berminyak"
+  ],
+  "coverage": null,
+  "finish": "matte",
+  "undertone": [
+   "semua"
+  ],
+  "tier": 2
+ },
+ {
+  "id": "P-16",
+  "nama": "Fix Mist Matte",
+  "merek": "Kirana",
+  "kategori": "Setting Spray",
+  "harga": 50000,
+  "stok": 19,
+  "kulit": [
+   "normal",
+   "berminyak"
+  ],
+  "coverage": null,
+  "finish": "matte",
+  "undertone": [
+   "semua"
+  ],
+  "tier": 0
+ },
+ {
+  "id": "P-17",
+  "nama": "Long Wear Setting Spray",
+  "merek": "Velvet Co",
+  "kategori": "Setting Spray",
+  "harga": 120000,
+  "stok": 0,
+  "kulit": [
+   "kering",
+   "normal",
+   "berminyak"
+  ],
+  "coverage": null,
+  "finish": "satin",
+  "undertone": [
+   "semua"
+  ],
+  "tier": 1
+ },
+ {
+  "id": "P-18",
+  "nama": "Dewy Fix Spray",
+  "merek": "Aurelle",
+  "kategori": "Setting Spray",
+  "harga": 210000,
+  "stok": 37,
+  "kulit": [
+   "kering",
+   "normal"
+  ],
+  "coverage": null,
+  "finish": "dewy",
+  "undertone": [
+   "semua"
+  ],
+  "tier": 2
+ },
+ {
+  "id": "P-19",
+  "nama": "Pop Blush Powder",
+  "merek": "Kirana",
+  "kategori": "Blush On",
+  "harga": 30000,
+  "stok": 6,
+  "kulit": [
+   "kering",
+   "normal",
+   "berminyak"
+  ],
+  "coverage": null,
+  "finish": "matte",
+  "undertone": [
+   "neutral",
+   "warm"
+  ],
+  "tier": 0
+ },
+ {
+  "id": "P-20",
+  "nama": "Cheek Cream Blush",
+  "merek": "Velvet Co",
+  "kategori": "Blush On",
+  "harga": 85000,
+  "stok": 40,
+  "kulit": [
+   "kering",
+   "normal"
+  ],
+  "coverage": null,
+  "finish": "dewy",
+  "undertone": [
+   "cool",
+   "neutral",
+   "warm"
+  ],
+  "tier": 1
+ },
+ {
+  "id": "P-21",
+  "nama": "Silk Blush Duo",
+  "merek": "Aurelle",
+  "kategori": "Blush On",
+  "harga": 165000,
+  "stok": 17,
+  "kulit": [
+   "kering",
+   "normal",
+   "berminyak"
+  ],
+  "coverage": null,
+  "finish": "satin",
+  "undertone": [
+   "cool",
+   "neutral"
+  ],
+  "tier": 2
+ },
+ {
+  "id": "P-22",
+  "nama": "Contour Stick",
+  "merek": "Kirana",
+  "kategori": "Contour",
+  "harga": 35000,
+  "stok": 39,
+  "kulit": [
+   "normal",
+   "berminyak"
+  ],
+  "coverage": null,
+  "finish": "matte",
+  "undertone": [
+   "neutral",
+   "warm"
+  ],
+  "tier": 0
+ },
+ {
+  "id": "P-23",
+  "nama": "Sculpt Palette Duo",
+  "merek": "Velvet Co",
+  "kategori": "Contour",
+  "harga": 95000,
+  "stok": 0,
+  "kulit": [
+   "kering",
+   "normal",
+   "berminyak"
+  ],
+  "coverage": null,
+  "finish": "matte",
+  "undertone": [
+   "cool",
+   "neutral",
+   "warm"
+  ],
+  "tier": 1
+ },
+ {
+  "id": "P-24",
+  "nama": "Cream Contour Wand",
+  "merek": "Aurelle",
+  "kategori": "Contour",
+  "harga": 170000,
+  "stok": 31,
+  "kulit": [
+   "kering",
+   "normal"
+  ],
+  "coverage": null,
+  "finish": "dewy",
+  "undertone": [
+   "cool",
+   "neutral"
+  ],
+  "tier": 2
+ },
+ {
+  "id": "P-25",
+  "nama": "Sun Kiss Bronzer",
+  "merek": "Kirana",
+  "kategori": "Bronzer",
+  "harga": 45000,
+  "stok": 19,
+  "kulit": [
+   "kering",
+   "normal",
+   "berminyak"
+  ],
+  "coverage": null,
+  "finish": "matte",
+  "undertone": [
+   "neutral",
+   "warm"
+  ],
+  "tier": 0
+ },
+ {
+  "id": "P-26",
+  "nama": "Warm Glow Bronzer",
+  "merek": "Velvet Co",
+  "kategori": "Bronzer",
+  "harga": 110000,
+  "stok": 33,
+  "kulit": [
+   "kering",
+   "normal",
+   "berminyak"
+  ],
+  "coverage": null,
+  "finish": "satin",
+  "undertone": [
+   "cool",
+   "neutral",
+   "warm"
+  ],
+  "tier": 1
+ },
+ {
+  "id": "P-27",
+  "nama": "Liquid Bronzer Drops",
+  "merek": "Aurelle",
+  "kategori": "Bronzer",
+  "harga": 190000,
+  "stok": 22,
+  "kulit": [
+   "kering",
+   "normal"
+  ],
+  "coverage": null,
+  "finish": "dewy",
+  "undertone": [
+   "neutral",
+   "warm"
+  ],
+  "tier": 2
+ },
+ {
+  "id": "P-28",
+  "nama": "Shimmer Highlighter",
+  "merek": "Kirana",
+  "kategori": "Highlighter",
+  "harga": 40000,
+  "stok": 5,
+  "kulit": [
+   "kering",
+   "normal"
+  ],
+  "coverage": null,
+  "finish": "dewy",
+  "undertone": [
+   "semua"
+  ],
+  "tier": 0
+ },
+ {
+  "id": "P-29",
+  "nama": "Glow Powder Highlighter",
+  "merek": "Velvet Co",
+  "kategori": "Highlighter",
+  "harga": 100000,
+  "stok": 15,
+  "kulit": [
+   "kering",
+   "normal",
+   "berminyak"
+  ],
+  "coverage": null,
+  "finish": "satin",
+  "undertone": [
+   "semua"
+  ],
+  "tier": 1
+ },
+ {
+  "id": "P-30",
+  "nama": "Liquid Illuminator",
+  "merek": "Aurelle",
+  "kategori": "Highlighter",
+  "harga": 180000,
+  "stok": 32,
+  "kulit": [
+   "kering",
+   "normal"
+  ],
+  "coverage": null,
+  "finish": "dewy",
+  "undertone": [
+   "semua"
+  ],
+  "tier": 2
+ },
+ {
+  "id": "P-31",
+  "nama": "Brow Pencil Slim",
+  "merek": "Kirana",
+  "kategori": "Alis",
+  "harga": 25000,
+  "stok": 26,
+  "kulit": [
+   "kering",
+   "normal",
+   "berminyak"
+  ],
+  "coverage": null,
+  "finish": "matte",
+  "undertone": [
+   "semua"
+  ],
+  "tier": 0
+ },
+ {
+  "id": "P-32",
+  "nama": "Brow Gel Tint",
+  "merek": "Velvet Co",
+  "kategori": "Alis",
+  "harga": 70000,
+  "stok": 22,
+  "kulit": [
+   "kering",
+   "normal",
+   "berminyak"
+  ],
+  "coverage": null,
+  "finish": "satin",
+  "undertone": [
+   "semua"
+  ],
+  "tier": 1
+ },
+ {
+  "id": "P-33",
+  "nama": "Brow Duo Pencil & Gel",
+  "merek": "Aurelle",
+  "kategori": "Alis",
+  "harga": 140000,
+  "stok": 14,
+  "kulit": [
+   "kering",
+   "normal",
+   "berminyak"
+  ],
+  "coverage": null,
+  "finish": "matte",
+  "undertone": [
+   "semua"
+  ],
+  "tier": 2
+ },
+ {
+  "id": "P-34",
+  "nama": "Nude Palette 9",
+  "merek": "Kirana",
+  "kategori": "Eyeshadow",
+  "harga": 55000,
+  "stok": 18,
+  "kulit": [
+   "kering",
+   "normal",
+   "berminyak"
+  ],
+  "coverage": null,
+  "finish": "matte",
+  "undertone": [
+   "semua"
+  ],
+  "tier": 0
+ },
+ {
+  "id": "P-35",
+  "nama": "Soft Glam Palette 12",
+  "merek": "Velvet Co",
+  "kategori": "Eyeshadow",
+  "harga": 130000,
+  "stok": 26,
+  "kulit": [
+   "kering",
+   "normal",
+   "berminyak"
+  ],
+  "coverage": null,
+  "finish": "satin",
+  "undertone": [
+   "semua"
+  ],
+  "tier": 1
+ },
+ {
+  "id": "P-36",
+  "nama": "Shimmer Quad Premium",
+  "merek": "Aurelle",
+  "kategori": "Eyeshadow",
+  "harga": 230000,
+  "stok": 11,
+  "kulit": [
+   "kering",
+   "normal",
+   "berminyak"
+  ],
+  "coverage": null,
+  "finish": "dewy",
+  "undertone": [
+   "semua"
+  ],
+  "tier": 2
+ },
+ {
+  "id": "P-37",
+  "nama": "Waterproof Pencil Liner",
+  "merek": "Kirana",
+  "kategori": "Eyeliner",
+  "harga": 25000,
+  "stok": 10,
+  "kulit": [
+   "kering",
+   "normal",
+   "berminyak"
+  ],
+  "coverage": null,
+  "finish": "matte",
+  "undertone": [
+   "semua"
+  ],
+  "tier": 0
+ },
+ {
+  "id": "P-38",
+  "nama": "Liquid Liner Fine Tip",
+  "merek": "Velvet Co",
+  "kategori": "Eyeliner",
+  "harga": 65000,
+  "stok": 29,
+  "kulit": [
+   "kering",
+   "normal",
+   "berminyak"
+  ],
+  "coverage": null,
+  "finish": "matte",
+  "undertone": [
+   "semua"
+  ],
+  "tier": 1
+ },
+ {
+  "id": "P-39",
+  "nama": "Gel Liner Smudgeproof",
+  "merek": "Aurelle",
+  "kategori": "Eyeliner",
+  "harga": 120000,
+  "stok": 11,
+  "kulit": [
+   "kering",
+   "normal",
+   "berminyak"
+  ],
+  "coverage": null,
+  "finish": "matte",
+  "undertone": [
+   "semua"
+  ],
+  "tier": 2
+ },
+ {
+  "id": "P-40",
+  "nama": "Curl Up Mascara",
+  "merek": "Kirana",
+  "kategori": "Maskara",
+  "harga": 35000,
+  "stok": 27,
+  "kulit": [
+   "kering",
+   "normal",
+   "berminyak"
+  ],
+  "coverage": null,
+  "finish": "matte",
+  "undertone": [
+   "semua"
+  ],
+  "tier": 0
+ },
+ {
+  "id": "P-41",
+  "nama": "Volume Lash Mascara",
+  "merek": "Velvet Co",
+  "kategori": "Maskara",
+  "harga": 85000,
+  "stok": 27,
+  "kulit": [
+   "kering",
+   "normal",
+   "berminyak"
+  ],
+  "coverage": null,
+  "finish": "matte",
+  "undertone": [
+   "semua"
+  ],
+  "tier": 1
+ },
+ {
+  "id": "P-42",
+  "nama": "Lash Primer + Mascara Set",
+  "merek": "Aurelle",
+  "kategori": "Maskara",
+  "harga": 165000,
+  "stok": 21,
+  "kulit": [
+   "kering",
+   "normal",
+   "berminyak"
+  ],
+  "coverage": null,
+  "finish": "matte",
+  "undertone": [
+   "semua"
+  ],
+  "tier": 2
+ },
+ {
+  "id": "P-43",
+  "nama": "Care Lip Balm",
+  "merek": "Kirana",
+  "kategori": "Lip Balm",
+  "harga": 20000,
+  "stok": 0,
+  "kulit": [
+   "kering",
+   "normal",
+   "berminyak"
+  ],
+  "coverage": null,
+  "finish": "dewy",
+  "undertone": [
+   "semua"
+  ],
+  "tier": 0
+ },
+ {
+  "id": "P-44",
+  "nama": "Tinted Lip Balm",
+  "merek": "Velvet Co",
+  "kategori": "Lip Balm",
+  "harga": 55000,
+  "stok": 7,
+  "kulit": [
+   "kering",
+   "normal",
+   "berminyak"
+  ],
+  "coverage": null,
+  "finish": "dewy",
+  "undertone": [
+   "semua"
+  ],
+  "tier": 1
+ },
+ {
+  "id": "P-45",
+  "nama": "Lip Primer Treatment",
+  "merek": "Aurelle",
+  "kategori": "Lip Balm",
+  "harga": 110000,
+  "stok": 34,
+  "kulit": [
+   "kering",
+   "normal",
+   "berminyak"
+  ],
+  "coverage": null,
+  "finish": "satin",
+  "undertone": [
+   "semua"
+  ],
+  "tier": 2
+ },
+ {
+  "id": "P-46",
+  "nama": "Lip Liner Nude",
+  "merek": "Kirana",
+  "kategori": "Lip Liner",
+  "harga": 25000,
+  "stok": 39,
+  "kulit": [
+   "kering",
+   "normal",
+   "berminyak"
+  ],
+  "coverage": null,
+  "finish": "matte",
+  "undertone": [
+   "semua"
+  ],
+  "tier": 0
+ },
+ {
+  "id": "P-47",
+  "nama": "Lip Liner Rose",
+  "merek": "Velvet Co",
+  "kategori": "Lip Liner",
+  "harga": 60000,
+  "stok": 12,
+  "kulit": [
+   "kering",
+   "normal",
+   "berminyak"
+  ],
+  "coverage": null,
+  "finish": "matte",
+  "undertone": [
+   "semua"
+  ],
+  "tier": 1
+ },
+ {
+  "id": "P-48",
+  "nama": "Lip Liner Duo",
+  "merek": "Aurelle",
+  "kategori": "Lip Liner",
+  "harga": 120000,
+  "stok": 29,
+  "kulit": [
+   "kering",
+   "normal",
+   "berminyak"
+  ],
+  "coverage": null,
+  "finish": "matte",
+  "undertone": [
+   "semua"
+  ],
+  "tier": 2
+ },
+ {
+  "id": "P-49",
+  "nama": "Matte Lip Cream",
+  "merek": "Kirana",
+  "kategori": "Lipstik",
+  "harga": 35000,
+  "stok": 10,
+  "kulit": [
+   "kering",
+   "normal",
+   "berminyak"
+  ],
+  "coverage": null,
+  "finish": "matte",
+  "undertone": [
+   "neutral",
+   "warm"
+  ],
+  "tier": 0
+ },
+ {
+  "id": "P-50",
+  "nama": "Satin Lipstick",
+  "merek": "Velvet Co",
+  "kategori": "Lipstik",
+  "harga": 90000,
+  "stok": 40,
+  "kulit": [
+   "kering",
+   "normal",
+   "berminyak"
+  ],
+  "coverage": null,
+  "finish": "satin",
+  "undertone": [
+   "cool",
+   "neutral",
+   "warm"
+  ],
+  "tier": 1
+ },
+ {
+  "id": "P-51",
+  "nama": "Velvet Lip Color Premium",
+  "merek": "Aurelle",
+  "kategori": "Lipstik",
+  "harga": 175000,
+  "stok": 23,
+  "kulit": [
+   "kering",
+   "normal",
+   "berminyak"
+  ],
+  "coverage": null,
+  "finish": "matte",
+  "undertone": [
+   "cool",
+   "neutral"
+  ],
+  "tier": 2
+ },
+ {
+  "id": "P-52",
+  "nama": "Water Lip Tint",
+  "merek": "Kirana",
+  "kategori": "Lip Tint",
+  "harga": 30000,
+  "stok": 28,
+  "kulit": [
+   "kering",
+   "normal",
+   "berminyak"
+  ],
+  "coverage": null,
+  "finish": "dewy",
+  "undertone": [
+   "neutral",
+   "warm"
+  ],
+  "tier": 0
+ },
+ {
+  "id": "P-53",
+  "nama": "Velvet Lip Tint",
+  "merek": "Velvet Co",
+  "kategori": "Lip Tint",
+  "harga": 70000,
+  "stok": 17,
+  "kulit": [
+   "kering",
+   "normal",
+   "berminyak"
+  ],
+  "coverage": null,
+  "finish": "matte",
+  "undertone": [
+   "cool",
+   "neutral",
+   "warm"
+  ],
+  "tier": 1
+ },
+ {
+  "id": "P-54",
+  "nama": "Glow Lip Tint",
+  "merek": "Aurelle",
+  "kategori": "Lip Tint",
+  "harga": 140000,
+  "stok": 9,
+  "kulit": [
+   "kering",
+   "normal",
+   "berminyak"
+  ],
+  "coverage": null,
+  "finish": "dewy",
+  "undertone": [
+   "cool",
+   "neutral"
+  ],
+  "tier": 2
+ },
+ {
+  "id": "P-55",
+  "nama": "Clear Gloss",
+  "merek": "Kirana",
+  "kategori": "Lip Gloss",
+  "harga": 30000,
+  "stok": 7,
+  "kulit": [
+   "kering",
+   "normal",
+   "berminyak"
+  ],
+  "coverage": null,
+  "finish": "dewy",
+  "undertone": [
+   "semua"
+  ],
+  "tier": 0
+ },
+ {
+  "id": "P-56",
+  "nama": "Plump Gloss",
+  "merek": "Velvet Co",
+  "kategori": "Lip Gloss",
+  "harga": 75000,
+  "stok": 19,
+  "kulit": [
+   "kering",
+   "normal",
+   "berminyak"
+  ],
+  "coverage": null,
+  "finish": "dewy",
+  "undertone": [
+   "semua"
+  ],
+  "tier": 1
+ },
+ {
+  "id": "P-57",
+  "nama": "Mirror Gloss",
+  "merek": "Aurelle",
+  "kategori": "Lip Gloss",
+  "harga": 150000,
+  "stok": 23,
+  "kulit": [
+   "kering",
+   "normal",
+   "berminyak"
+  ],
+  "coverage": null,
+  "finish": "dewy",
+  "undertone": [
+   "semua"
+  ],
+  "tier": 2
+ }
+]

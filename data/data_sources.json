@@ -1,0 +1,20 @@
+{
+ "sintetis": {
+  "label": "Data sintetis",
+  "jenis": "synthetic",
+  "dapat_dipakai_untuk": "demo dan pengujian teknis",
+  "catatan": "Dibuat oleh make_data.py; tidak mewakili preferensi pengguna nyata."
+ },
+ "survey_anonim": {
+  "label": "Survei anonim",
+  "jenis": "survey",
+  "dapat_dipakai_untuk": "evaluasi setelah consent",
+  "catatan": "Gunakan hanya atribut terstruktur yang sudah dianonimkan dan disetujui responden."
+ },
+ "feedback_consent": {
+  "label": "Feedback dengan persetujuan",
+  "jenis": "feedback",
+  "dapat_dipakai_untuk": "pembelajaran kasus berikutnya",
+  "catatan": "Tidak menyimpan isi percakapan atau identitas pengguna."
+ }
+}

@@ -1,0 +1,32 @@
+{
+  "seed": 2026,
+  "split": {
+    "train": 96,
+    "test": 24,
+    "ratio_test": 0.2
+  },
+  "definition": {
+    "precision_at_3": "irisan tiga produk rekomendasi pertama dengan paket kasus uji / 3",
+    "budget_compliance": "proporsi paket dengan total <= budget profil",
+    "avg_product_score": "rata-rata skor kecocokan produk dalam paket",
+    "avg_top_case_similarity": "rata-rata kemiripan kasus teratas"
+  },
+  "results": [
+    {
+      "mode": "cbr",
+      "test_cases": 24,
+      "precision_at_3": 0.8194,
+      "budget_compliance": 0.9583,
+      "avg_product_score": 0.8193,
+      "avg_top_case_similarity": 0.9417
+    },
+    {
+      "mode": "hybrid",
+      "test_cases": 24,
+      "precision_at_3": 0.8889,
+      "budget_compliance": 0.9583,
+      "avg_product_score": 0.77,
+      "avg_top_case_similarity": 0.7894
+    }
+  ]
+}

@@ -1,0 +1,2651 @@
+[
+ {
+  "id": "K-001",
+  "profil": {
+   "kulit": 2.7,
+   "coverage": 7.4,
+   "budget": 600000,
+   "undertone": "neutral",
+   "kebutuhan": "kampus"
+  },
+  "paket": [
+   "P-02",
+   "P-08",
+   "P-11",
+   "P-14",
+   "P-32",
+   "P-41",
+   "P-52"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-002",
+  "profil": {
+   "kulit": 8.3,
+   "coverage": 6.1,
+   "budget": 1160000,
+   "undertone": "cool",
+   "kebutuhan": "pesta"
+  },
+  "paket": [
+   "P-01",
+   "P-04",
+   "P-11",
+   "P-13",
+   "P-16",
+   "P-19",
+   "P-22",
+   "P-29",
+   "P-33",
+   "P-34",
+   "P-39",
+   "P-41",
+   "P-48",
+   "P-51"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-003",
+  "profil": {
+   "kulit": 8.4,
+   "coverage": 5.6,
+   "budget": 670000,
+   "undertone": "warm",
+   "kebutuhan": "kampus"
+  },
+  "paket": [
+   "P-02",
+   "P-07",
+   "P-11",
+   "P-13",
+   "P-32",
+   "P-42",
+   "P-53"
+  ],
+  "rating": 5,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-004",
+  "profil": {
+   "kulit": 4.6,
+   "coverage": 1.7,
+   "budget": 1040000,
+   "undertone": "warm",
+   "kebutuhan": "pesta"
+  },
+  "paket": [
+   "P-02",
+   "P-04",
+   "P-11",
+   "P-14",
+   "P-16",
+   "P-20",
+   "P-22",
+   "P-29",
+   "P-32",
+   "P-34",
+   "P-38",
+   "P-41",
+   "P-47",
+   "P-50"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-005",
+  "profil": {
+   "kulit": 5.6,
+   "coverage": 4.5,
+   "budget": 170000,
+   "undertone": "neutral",
+   "kebutuhan": "harian"
+  },
+  "paket": [
+   "P-07",
+   "P-13",
+   "P-31",
+   "P-52"
+  ],
+  "rating": 5,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-006",
+  "profil": {
+   "kulit": 2.0,
+   "coverage": 6.1,
+   "budget": 270000,
+   "undertone": "cool",
+   "kebutuhan": "harian"
+  },
+  "paket": [
+   "P-08",
+   "P-14",
+   "P-31",
+   "P-52"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-007",
+  "profil": {
+   "kulit": 9.7,
+   "coverage": 4.9,
+   "budget": 160000,
+   "undertone": "warm",
+   "kebutuhan": "harian"
+  },
+  "paket": [
+   "P-07",
+   "P-13",
+   "P-31",
+   "P-52"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-008",
+  "profil": {
+   "kulit": 5.3,
+   "coverage": 9.2,
+   "budget": 480000,
+   "undertone": "warm",
+   "kebutuhan": "kampus"
+  },
+  "paket": [
+   "P-02",
+   "P-07",
+   "P-10",
+   "P-14",
+   "P-32",
+   "P-41",
+   "P-52"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-009",
+  "profil": {
+   "kulit": 2.2,
+   "coverage": 5.1,
+   "budget": 240000,
+   "undertone": "warm",
+   "kebutuhan": "kampus"
+  },
+  "paket": [
+   "P-07",
+   "P-14",
+   "P-31",
+   "P-40",
+   "P-52"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-010",
+  "profil": {
+   "kulit": 3.2,
+   "coverage": 2.1,
+   "budget": 340000,
+   "undertone": "neutral",
+   "kebutuhan": "harian"
+  },
+  "paket": [
+   "P-08",
+   "P-14",
+   "P-32",
+   "P-52"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-011",
+  "profil": {
+   "kulit": 1.8,
+   "coverage": 1.1,
+   "budget": 760000,
+   "undertone": "cool",
+   "kebutuhan": "pesta"
+  },
+  "paket": [
+   "P-02",
+   "P-06",
+   "P-11",
+   "P-14",
+   "P-19",
+   "P-31",
+   "P-40",
+   "P-46",
+   "P-49"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-012",
+  "profil": {
+   "kulit": 8.0,
+   "coverage": 6.1,
+   "budget": 660000,
+   "undertone": "neutral",
+   "kebutuhan": "pesta"
+  },
+  "paket": [
+   "P-01",
+   "P-04",
+   "P-10",
+   "P-13",
+   "P-16",
+   "P-19",
+   "P-22",
+   "P-29",
+   "P-31",
+   "P-34",
+   "P-37",
+   "P-40",
+   "P-47",
+   "P-49"
+  ],
+  "rating": 3,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-013",
+  "profil": {
+   "kulit": 3.2,
+   "coverage": 5.4,
+   "budget": 230000,
+   "undertone": "warm",
+   "kebutuhan": "kampus"
+  },
+  "paket": [
+   "P-07",
+   "P-14",
+   "P-31",
+   "P-40",
+   "P-52"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-014",
+  "profil": {
+   "kulit": 3.3,
+   "coverage": 5.5,
+   "budget": 1360000,
+   "undertone": "neutral",
+   "kebutuhan": "pesta"
+  },
+  "paket": [
+   "P-02",
+   "P-06",
+   "P-11",
+   "P-14",
+   "P-18",
+   "P-20",
+   "P-22",
+   "P-28",
+   "P-32",
+   "P-34",
+   "P-38",
+   "P-40",
+   "P-47",
+   "P-50"
+  ],
+  "rating": 3,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-015",
+  "profil": {
+   "kulit": 1.6,
+   "coverage": 5.3,
+   "budget": 590000,
+   "undertone": "warm",
+   "kebutuhan": "kampus"
+  },
+  "paket": [
+   "P-02",
+   "P-08",
+   "P-11",
+   "P-14",
+   "P-32",
+   "P-41",
+   "P-52"
+  ],
+  "rating": 5,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-016",
+  "profil": {
+   "kulit": 3.9,
+   "coverage": 4.0,
+   "budget": 330000,
+   "undertone": "warm",
+   "kebutuhan": "kampus"
+  },
+  "paket": [
+   "P-01",
+   "P-07",
+   "P-10",
+   "P-14",
+   "P-31",
+   "P-40",
+   "P-52"
+  ],
+  "rating": 3,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-017",
+  "profil": {
+   "kulit": 7.7,
+   "coverage": 5.0,
+   "budget": 180000,
+   "undertone": "warm",
+   "kebutuhan": "harian"
+  },
+  "paket": [
+   "P-07",
+   "P-13",
+   "P-31",
+   "P-52"
+  ],
+  "rating": 5,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-018",
+  "profil": {
+   "kulit": 4.5,
+   "coverage": 4.6,
+   "budget": 160000,
+   "undertone": "cool",
+   "kebutuhan": "harian"
+  },
+  "paket": [
+   "P-07",
+   "P-13",
+   "P-31",
+   "P-52"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-019",
+  "profil": {
+   "kulit": 6.1,
+   "coverage": 3.9,
+   "budget": 690000,
+   "undertone": "warm",
+   "kebutuhan": "kampus"
+  },
+  "paket": [
+   "P-02",
+   "P-07",
+   "P-11",
+   "P-14",
+   "P-33",
+   "P-42",
+   "P-53"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-020",
+  "profil": {
+   "kulit": 0.1,
+   "coverage": 5.2,
+   "budget": 620000,
+   "undertone": "warm",
+   "kebutuhan": "kampus"
+  },
+  "paket": [
+   "P-02",
+   "P-08",
+   "P-11",
+   "P-14",
+   "P-32",
+   "P-41",
+   "P-52"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-021",
+  "profil": {
+   "kulit": 7.9,
+   "coverage": 6.3,
+   "budget": 340000,
+   "undertone": "cool",
+   "kebutuhan": "kampus"
+  },
+  "paket": [
+   "P-01",
+   "P-07",
+   "P-10",
+   "P-13",
+   "P-31",
+   "P-41",
+   "P-53"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-022",
+  "profil": {
+   "kulit": 5.3,
+   "coverage": 2.9,
+   "budget": 240000,
+   "undertone": "cool",
+   "kebutuhan": "harian"
+  },
+  "paket": [
+   "P-07",
+   "P-13",
+   "P-31",
+   "P-53"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-023",
+  "profil": {
+   "kulit": 2.5,
+   "coverage": 2.2,
+   "budget": 1350000,
+   "undertone": "neutral",
+   "kebutuhan": "pesta"
+  },
+  "paket": [
+   "P-02",
+   "P-06",
+   "P-11",
+   "P-14",
+   "P-18",
+   "P-20",
+   "P-24",
+   "P-28",
+   "P-32",
+   "P-34",
+   "P-37",
+   "P-40",
+   "P-46",
+   "P-49"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-024",
+  "profil": {
+   "kulit": 9.5,
+   "coverage": 5.4,
+   "budget": 440000,
+   "undertone": "warm",
+   "kebutuhan": "kampus"
+  },
+  "paket": [
+   "P-02",
+   "P-07",
+   "P-10",
+   "P-14",
+   "P-32",
+   "P-41",
+   "P-52"
+  ],
+  "rating": 5,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-025",
+  "profil": {
+   "kulit": 5.5,
+   "coverage": 8.4,
+   "budget": 1460000,
+   "undertone": "warm",
+   "kebutuhan": "pesta"
+  },
+  "paket": [
+   "P-02",
+   "P-04",
+   "P-11",
+   "P-15",
+   "P-16",
+   "P-21",
+   "P-22",
+   "P-29",
+   "P-32",
+   "P-35",
+   "P-38",
+   "P-41",
+   "P-48",
+   "P-50"
+  ],
+  "rating": 5,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-026",
+  "profil": {
+   "kulit": 5.5,
+   "coverage": 7.6,
+   "budget": 1330000,
+   "undertone": "cool",
+   "kebutuhan": "pesta"
+  },
+  "paket": [
+   "P-02",
+   "P-04",
+   "P-11",
+   "P-14",
+   "P-16",
+   "P-21",
+   "P-22",
+   "P-29",
+   "P-33",
+   "P-35",
+   "P-38",
+   "P-41",
+   "P-48",
+   "P-50"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-027",
+  "profil": {
+   "kulit": 5.7,
+   "coverage": 7.2,
+   "budget": 1150000,
+   "undertone": "neutral",
+   "kebutuhan": "pesta"
+  },
+  "paket": [
+   "P-02",
+   "P-04",
+   "P-11",
+   "P-14",
+   "P-16",
+   "P-19",
+   "P-22",
+   "P-29",
+   "P-33",
+   "P-35",
+   "P-38",
+   "P-41",
+   "P-47",
+   "P-50"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-028",
+  "profil": {
+   "kulit": 4.9,
+   "coverage": 4.9,
+   "budget": 970000,
+   "undertone": "neutral",
+   "kebutuhan": "pesta"
+  },
+  "paket": [
+   "P-02",
+   "P-04",
+   "P-11",
+   "P-14",
+   "P-16",
+   "P-19",
+   "P-22",
+   "P-29",
+   "P-32",
+   "P-34",
+   "P-38",
+   "P-40",
+   "P-47",
+   "P-50"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-029",
+  "profil": {
+   "kulit": 7.7,
+   "coverage": 8.0,
+   "budget": 210000,
+   "undertone": "neutral",
+   "kebutuhan": "kampus"
+  },
+  "paket": [
+   "P-07",
+   "P-10",
+   "P-13",
+   "P-31",
+   "P-40",
+   "P-52"
+  ],
+  "rating": 5,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-030",
+  "profil": {
+   "kulit": 2.2,
+   "coverage": 8.6,
+   "budget": 110000,
+   "undertone": "neutral",
+   "kebutuhan": "harian"
+  },
+  "paket": [
+   "P-07",
+   "P-14",
+   "P-52"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-031",
+  "profil": {
+   "kulit": 8.5,
+   "coverage": 3.5,
+   "budget": 250000,
+   "undertone": "neutral",
+   "kebutuhan": "kampus"
+  },
+  "paket": [
+   "P-01",
+   "P-07",
+   "P-10",
+   "P-13",
+   "P-31",
+   "P-40",
+   "P-52"
+  ],
+  "rating": 5,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-032",
+  "profil": {
+   "kulit": 2.6,
+   "coverage": 5.1,
+   "budget": 150000,
+   "undertone": "warm",
+   "kebutuhan": "harian"
+  },
+  "paket": [
+   "P-07",
+   "P-14",
+   "P-52"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-033",
+  "profil": {
+   "kulit": 2.5,
+   "coverage": 2.4,
+   "budget": 390000,
+   "undertone": "warm",
+   "kebutuhan": "kampus"
+  },
+  "paket": [
+   "P-08",
+   "P-11",
+   "P-14",
+   "P-31",
+   "P-40",
+   "P-52"
+  ],
+  "rating": 5,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-034",
+  "profil": {
+   "kulit": 3.0,
+   "coverage": 3.8,
+   "budget": 120000,
+   "undertone": "warm",
+   "kebutuhan": "harian"
+  },
+  "paket": [
+   "P-07",
+   "P-14",
+   "P-52"
+  ],
+  "rating": 3,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-035",
+  "profil": {
+   "kulit": 7.3,
+   "coverage": 3.9,
+   "budget": 470000,
+   "undertone": "cool",
+   "kebutuhan": "kampus"
+  },
+  "paket": [
+   "P-01",
+   "P-08",
+   "P-10",
+   "P-13",
+   "P-32",
+   "P-41",
+   "P-53"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-036",
+  "profil": {
+   "kulit": 4.2,
+   "coverage": 5.4,
+   "budget": 370000,
+   "undertone": "warm",
+   "kebutuhan": "harian"
+  },
+  "paket": [
+   "P-08",
+   "P-14",
+   "P-31",
+   "P-53"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-037",
+  "profil": {
+   "kulit": 5.4,
+   "coverage": 6.4,
+   "budget": 800000,
+   "undertone": "warm",
+   "kebutuhan": "pesta"
+  },
+  "paket": [
+   "P-02",
+   "P-04",
+   "P-10",
+   "P-14",
+   "P-16",
+   "P-19",
+   "P-22",
+   "P-29",
+   "P-32",
+   "P-34",
+   "P-37",
+   "P-40",
+   "P-47",
+   "P-49"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-038",
+  "profil": {
+   "kulit": 5.9,
+   "coverage": 3.8,
+   "budget": 870000,
+   "undertone": "neutral",
+   "kebutuhan": "pesta"
+  },
+  "paket": [
+   "P-02",
+   "P-04",
+   "P-10",
+   "P-14",
+   "P-16",
+   "P-19",
+   "P-22",
+   "P-29",
+   "P-32",
+   "P-34",
+   "P-37",
+   "P-41",
+   "P-47",
+   "P-49"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-039",
+  "profil": {
+   "kulit": 6.8,
+   "coverage": 4.4,
+   "budget": 190000,
+   "undertone": "neutral",
+   "kebutuhan": "harian"
+  },
+  "paket": [
+   "P-07",
+   "P-13",
+   "P-31",
+   "P-53"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-040",
+  "profil": {
+   "kulit": 4.5,
+   "coverage": 3.2,
+   "budget": 1050000,
+   "undertone": "neutral",
+   "kebutuhan": "pesta"
+  },
+  "paket": [
+   "P-02",
+   "P-04",
+   "P-11",
+   "P-14",
+   "P-16",
+   "P-20",
+   "P-22",
+   "P-29",
+   "P-32",
+   "P-34",
+   "P-38",
+   "P-41",
+   "P-47",
+   "P-50"
+  ],
+  "rating": 3,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-041",
+  "profil": {
+   "kulit": 0.6,
+   "coverage": 4.1,
+   "budget": 1440000,
+   "undertone": "warm",
+   "kebutuhan": "pesta"
+  },
+  "paket": [
+   "P-02",
+   "P-06",
+   "P-11",
+   "P-14",
+   "P-18",
+   "P-20",
+   "P-22",
+   "P-28",
+   "P-32",
+   "P-35",
+   "P-37",
+   "P-41",
+   "P-47",
+   "P-50"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-042",
+  "profil": {
+   "kulit": 8.3,
+   "coverage": 7.9,
+   "budget": 1350000,
+   "undertone": "neutral",
+   "kebutuhan": "pesta"
+  },
+  "paket": [
+   "P-02",
+   "P-04",
+   "P-10",
+   "P-15",
+   "P-16",
+   "P-19",
+   "P-22",
+   "P-29",
+   "P-33",
+   "P-34",
+   "P-39",
+   "P-42",
+   "P-48",
+   "P-50"
+  ],
+  "rating": 5,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-043",
+  "profil": {
+   "kulit": 3.5,
+   "coverage": 4.2,
+   "budget": 480000,
+   "undertone": "cool",
+   "kebutuhan": "kampus"
+  },
+  "paket": [
+   "P-02",
+   "P-08",
+   "P-11",
+   "P-14",
+   "P-31",
+   "P-40",
+   "P-52"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-044",
+  "profil": {
+   "kulit": 5.8,
+   "coverage": 2.7,
+   "budget": 90000,
+   "undertone": "warm",
+   "kebutuhan": "harian"
+  },
+  "paket": [
+   "P-07",
+   "P-13",
+   "P-52"
+  ],
+  "rating": 5,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-045",
+  "profil": {
+   "kulit": 9.1,
+   "coverage": 9.0,
+   "budget": 250000,
+   "undertone": "neutral",
+   "kebutuhan": "kampus"
+  },
+  "paket": [
+   "P-01",
+   "P-07",
+   "P-10",
+   "P-13",
+   "P-31",
+   "P-40",
+   "P-52"
+  ],
+  "rating": 5,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-046",
+  "profil": {
+   "kulit": 1.4,
+   "coverage": 2.2,
+   "budget": 1430000,
+   "undertone": "neutral",
+   "kebutuhan": "pesta"
+  },
+  "paket": [
+   "P-02",
+   "P-06",
+   "P-11",
+   "P-14",
+   "P-18",
+   "P-20",
+   "P-24",
+   "P-28",
+   "P-32",
+   "P-34",
+   "P-37",
+   "P-40",
+   "P-47",
+   "P-50"
+  ],
+  "rating": 5,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-047",
+  "profil": {
+   "kulit": 9.9,
+   "coverage": 5.2,
+   "budget": 180000,
+   "undertone": "neutral",
+   "kebutuhan": "harian"
+  },
+  "paket": [
+   "P-07",
+   "P-13",
+   "P-31",
+   "P-53"
+  ],
+  "rating": 5,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-048",
+  "profil": {
+   "kulit": 1.4,
+   "coverage": 8.6,
+   "budget": 650000,
+   "undertone": "neutral",
+   "kebutuhan": "kampus"
+  },
+  "paket": [
+   "P-02",
+   "P-08",
+   "P-11",
+   "P-14",
+   "P-32",
+   "P-41",
+   "P-52"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-049",
+  "profil": {
+   "kulit": 4.7,
+   "coverage": 9.4,
+   "budget": 290000,
+   "undertone": "warm",
+   "kebutuhan": "harian"
+  },
+  "paket": [
+   "P-07",
+   "P-13",
+   "P-32",
+   "P-52"
+  ],
+  "rating": 3,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-050",
+  "profil": {
+   "kulit": 4.3,
+   "coverage": 7.4,
+   "budget": 1140000,
+   "undertone": "neutral",
+   "kebutuhan": "pesta"
+  },
+  "paket": [
+   "P-02",
+   "P-04",
+   "P-11",
+   "P-14",
+   "P-16",
+   "P-20",
+   "P-22",
+   "P-29",
+   "P-32",
+   "P-35",
+   "P-37",
+   "P-41",
+   "P-47",
+   "P-50"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-051",
+  "profil": {
+   "kulit": 5.5,
+   "coverage": 4.9,
+   "budget": 570000,
+   "undertone": "neutral",
+   "kebutuhan": "pesta"
+  },
+  "paket": [
+   "P-01",
+   "P-04",
+   "P-10",
+   "P-13",
+   "P-16",
+   "P-19",
+   "P-22",
+   "P-28",
+   "P-31",
+   "P-34",
+   "P-37",
+   "P-40",
+   "P-46",
+   "P-49"
+  ],
+  "rating": 3,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-052",
+  "profil": {
+   "kulit": 8.0,
+   "coverage": 2.6,
+   "budget": 260000,
+   "undertone": "cool",
+   "kebutuhan": "harian"
+  },
+  "paket": [
+   "P-07",
+   "P-13",
+   "P-32",
+   "P-53"
+  ],
+  "rating": 5,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-053",
+  "profil": {
+   "kulit": 2.4,
+   "coverage": 3.1,
+   "budget": 500000,
+   "undertone": "neutral",
+   "kebutuhan": "pesta"
+  },
+  "paket": [
+   "P-02",
+   "P-04",
+   "P-11",
+   "P-14",
+   "P-19",
+   "P-31",
+   "P-40",
+   "P-46",
+   "P-49"
+  ],
+  "rating": 3,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-054",
+  "profil": {
+   "kulit": 6.6,
+   "coverage": 9.0,
+   "budget": 180000,
+   "undertone": "cool",
+   "kebutuhan": "harian"
+  },
+  "paket": [
+   "P-07",
+   "P-13",
+   "P-31",
+   "P-53"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-055",
+  "profil": {
+   "kulit": 7.7,
+   "coverage": 8.2,
+   "budget": 500000,
+   "undertone": "cool",
+   "kebutuhan": "kampus"
+  },
+  "paket": [
+   "P-01",
+   "P-08",
+   "P-11",
+   "P-13",
+   "P-31",
+   "P-41",
+   "P-53"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-056",
+  "profil": {
+   "kulit": 3.3,
+   "coverage": 5.1,
+   "budget": 1470000,
+   "undertone": "neutral",
+   "kebutuhan": "pesta"
+  },
+  "paket": [
+   "P-02",
+   "P-04",
+   "P-11",
+   "P-14",
+   "P-18",
+   "P-21",
+   "P-22",
+   "P-29",
+   "P-32",
+   "P-35",
+   "P-39",
+   "P-41",
+   "P-48",
+   "P-50"
+  ],
+  "rating": 3,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-057",
+  "profil": {
+   "kulit": 6.5,
+   "coverage": 4.5,
+   "budget": 700000,
+   "undertone": "warm",
+   "kebutuhan": "kampus"
+  },
+  "paket": [
+   "P-02",
+   "P-08",
+   "P-11",
+   "P-14",
+   "P-32",
+   "P-42",
+   "P-53"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-058",
+  "profil": {
+   "kulit": 6.4,
+   "coverage": 8.4,
+   "budget": 220000,
+   "undertone": "warm",
+   "kebutuhan": "harian"
+  },
+  "paket": [
+   "P-07",
+   "P-13",
+   "P-31",
+   "P-53"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-059",
+  "profil": {
+   "kulit": 6.5,
+   "coverage": 2.4,
+   "budget": 370000,
+   "undertone": "neutral",
+   "kebutuhan": "harian"
+  },
+  "paket": [
+   "P-08",
+   "P-14",
+   "P-32",
+   "P-53"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-060",
+  "profil": {
+   "kulit": 4.8,
+   "coverage": 1.1,
+   "budget": 860000,
+   "undertone": "warm",
+   "kebutuhan": "pesta"
+  },
+  "paket": [
+   "P-02",
+   "P-04",
+   "P-11",
+   "P-14",
+   "P-16",
+   "P-19",
+   "P-22",
+   "P-28",
+   "P-32",
+   "P-34",
+   "P-38",
+   "P-40",
+   "P-47",
+   "P-49"
+  ],
+  "rating": 3,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-061",
+  "profil": {
+   "kulit": 9.6,
+   "coverage": 7.2,
+   "budget": 590000,
+   "undertone": "neutral",
+   "kebutuhan": "kampus"
+  },
+  "paket": [
+   "P-02",
+   "P-07",
+   "P-10",
+   "P-14",
+   "P-33",
+   "P-41",
+   "P-53"
+  ],
+  "rating": 5,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-062",
+  "profil": {
+   "kulit": 6.4,
+   "coverage": 7.7,
+   "budget": 370000,
+   "undertone": "cool",
+   "kebutuhan": "harian"
+  },
+  "paket": [
+   "P-08",
+   "P-14",
+   "P-32",
+   "P-53"
+  ],
+  "rating": 5,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-063",
+  "profil": {
+   "kulit": 7.7,
+   "coverage": 4.9,
+   "budget": 240000,
+   "undertone": "warm",
+   "kebutuhan": "kampus"
+  },
+  "paket": [
+   "P-07",
+   "P-10",
+   "P-13",
+   "P-31",
+   "P-40",
+   "P-52"
+  ],
+  "rating": 5,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-064",
+  "profil": {
+   "kulit": 4.6,
+   "coverage": 6.2,
+   "budget": 280000,
+   "undertone": "cool",
+   "kebutuhan": "kampus"
+  },
+  "paket": [
+   "P-01",
+   "P-07",
+   "P-10",
+   "P-13",
+   "P-31",
+   "P-40",
+   "P-52"
+  ],
+  "rating": 5,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-065",
+  "profil": {
+   "kulit": 0.3,
+   "coverage": 2.7,
+   "budget": 360000,
+   "undertone": "warm",
+   "kebutuhan": "harian"
+  },
+  "paket": [
+   "P-08",
+   "P-14",
+   "P-32",
+   "P-52"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-066",
+  "profil": {
+   "kulit": 1.3,
+   "coverage": 8.5,
+   "budget": 140000,
+   "undertone": "neutral",
+   "kebutuhan": "harian"
+  },
+  "paket": [
+   "P-07",
+   "P-14",
+   "P-52"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-067",
+  "profil": {
+   "kulit": 6.0,
+   "coverage": 5.8,
+   "budget": 320000,
+   "undertone": "warm",
+   "kebutuhan": "harian"
+  },
+  "paket": [
+   "P-08",
+   "P-14",
+   "P-32",
+   "P-52"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-068",
+  "profil": {
+   "kulit": 3.1,
+   "coverage": 8.6,
+   "budget": 1500000,
+   "undertone": "neutral",
+   "kebutuhan": "pesta"
+  },
+  "paket": [
+   "P-02",
+   "P-06",
+   "P-11",
+   "P-14",
+   "P-16",
+   "P-20",
+   "P-24",
+   "P-28",
+   "P-32",
+   "P-35",
+   "P-39",
+   "P-41",
+   "P-47",
+   "P-50"
+  ],
+  "rating": 3,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-069",
+  "profil": {
+   "kulit": 1.5,
+   "coverage": 7.3,
+   "budget": 660000,
+   "undertone": "cool",
+   "kebutuhan": "kampus"
+  },
+  "paket": [
+   "P-03",
+   "P-08",
+   "P-11",
+   "P-14",
+   "P-32",
+   "P-41",
+   "P-52"
+  ],
+  "rating": 5,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-070",
+  "profil": {
+   "kulit": 7.4,
+   "coverage": 3.7,
+   "budget": 90000,
+   "undertone": "warm",
+   "kebutuhan": "harian"
+  },
+  "paket": [
+   "P-07",
+   "P-13",
+   "P-52"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-071",
+  "profil": {
+   "kulit": 6.2,
+   "coverage": 5.4,
+   "budget": 560000,
+   "undertone": "warm",
+   "kebutuhan": "kampus"
+  },
+  "paket": [
+   "P-02",
+   "P-07",
+   "P-11",
+   "P-14",
+   "P-32",
+   "P-41",
+   "P-53"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-072",
+  "profil": {
+   "kulit": 7.1,
+   "coverage": 3.2,
+   "budget": 110000,
+   "undertone": "warm",
+   "kebutuhan": "harian"
+  },
+  "paket": [
+   "P-07",
+   "P-13",
+   "P-52"
+  ],
+  "rating": 5,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-073",
+  "profil": {
+   "kulit": 8.8,
+   "coverage": 5.9,
+   "budget": 470000,
+   "undertone": "cool",
+   "kebutuhan": "kampus"
+  },
+  "paket": [
+   "P-01",
+   "P-08",
+   "P-11",
+   "P-13",
+   "P-31",
+   "P-41",
+   "P-53"
+  ],
+  "rating": 5,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-074",
+  "profil": {
+   "kulit": 5.0,
+   "coverage": 4.9,
+   "budget": 510000,
+   "undertone": "warm",
+   "kebutuhan": "kampus"
+  },
+  "paket": [
+   "P-02",
+   "P-07",
+   "P-10",
+   "P-14",
+   "P-32",
+   "P-41",
+   "P-53"
+  ],
+  "rating": 5,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-075",
+  "profil": {
+   "kulit": 7.5,
+   "coverage": 2.8,
+   "budget": 280000,
+   "undertone": "warm",
+   "kebutuhan": "harian"
+  },
+  "paket": [
+   "P-07",
+   "P-13",
+   "P-31",
+   "P-52"
+  ],
+  "rating": 3,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-076",
+  "profil": {
+   "kulit": 6.5,
+   "coverage": 6.3,
+   "budget": 760000,
+   "undertone": "neutral",
+   "kebutuhan": "pesta"
+  },
+  "paket": [
+   "P-01",
+   "P-04",
+   "P-10",
+   "P-13",
+   "P-16",
+   "P-19",
+   "P-22",
+   "P-29",
+   "P-32",
+   "P-34",
+   "P-37",
+   "P-41",
+   "P-47",
+   "P-49"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-077",
+  "profil": {
+   "kulit": 5.6,
+   "coverage": 5.4,
+   "budget": 580000,
+   "undertone": "cool",
+   "kebutuhan": "kampus"
+  },
+  "paket": [
+   "P-02",
+   "P-08",
+   "P-11",
+   "P-14",
+   "P-32",
+   "P-40",
+   "P-53"
+  ],
+  "rating": 3,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-078",
+  "profil": {
+   "kulit": 7.0,
+   "coverage": 4.2,
+   "budget": 600000,
+   "undertone": "neutral",
+   "kebutuhan": "kampus"
+  },
+  "paket": [
+   "P-02",
+   "P-07",
+   "P-11",
+   "P-14",
+   "P-31",
+   "P-41",
+   "P-53"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-079",
+  "profil": {
+   "kulit": 5.3,
+   "coverage": 0.8,
+   "budget": 400000,
+   "undertone": "neutral",
+   "kebutuhan": "harian"
+  },
+  "paket": [
+   "P-08",
+   "P-14",
+   "P-32",
+   "P-53"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-080",
+  "profil": {
+   "kulit": 5.6,
+   "coverage": 6.0,
+   "budget": 480000,
+   "undertone": "cool",
+   "kebutuhan": "kampus"
+  },
+  "paket": [
+   "P-01",
+   "P-07",
+   "P-11",
+   "P-14",
+   "P-32",
+   "P-40",
+   "P-53"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-081",
+  "profil": {
+   "kulit": 7.0,
+   "coverage": 9.4,
+   "budget": 460000,
+   "undertone": "neutral",
+   "kebutuhan": "kampus"
+  },
+  "paket": [
+   "P-01",
+   "P-07",
+   "P-10",
+   "P-14",
+   "P-32",
+   "P-41",
+   "P-53"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-082",
+  "profil": {
+   "kulit": 7.0,
+   "coverage": 2.1,
+   "budget": 420000,
+   "undertone": "neutral",
+   "kebutuhan": "kampus"
+  },
+  "paket": [
+   "P-01",
+   "P-07",
+   "P-10",
+   "P-13",
+   "P-32",
+   "P-41",
+   "P-53"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-083",
+  "profil": {
+   "kulit": 5.9,
+   "coverage": 1.2,
+   "budget": 610000,
+   "undertone": "warm",
+   "kebutuhan": "kampus"
+  },
+  "paket": [
+   "P-02",
+   "P-08",
+   "P-11",
+   "P-14",
+   "P-32",
+   "P-41",
+   "P-53"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-084",
+  "profil": {
+   "kulit": 2.5,
+   "coverage": 1.5,
+   "budget": 670000,
+   "undertone": "warm",
+   "kebutuhan": "kampus"
+  },
+  "paket": [
+   "P-02",
+   "P-08",
+   "P-12",
+   "P-14",
+   "P-32",
+   "P-41",
+   "P-52"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-085",
+  "profil": {
+   "kulit": 5.9,
+   "coverage": 5.2,
+   "budget": 1010000,
+   "undertone": "warm",
+   "kebutuhan": "pesta"
+  },
+  "paket": [
+   "P-01",
+   "P-04",
+   "P-11",
+   "P-14",
+   "P-16",
+   "P-19",
+   "P-22",
+   "P-29",
+   "P-32",
+   "P-34",
+   "P-39",
+   "P-41",
+   "P-47",
+   "P-50"
+  ],
+  "rating": 3,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-086",
+  "profil": {
+   "kulit": 4.6,
+   "coverage": 5.9,
+   "budget": 430000,
+   "undertone": "warm",
+   "kebutuhan": "kampus"
+  },
+  "paket": [
+   "P-02",
+   "P-07",
+   "P-11",
+   "P-14",
+   "P-31",
+   "P-40",
+   "P-52"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-087",
+  "profil": {
+   "kulit": 6.8,
+   "coverage": 9.0,
+   "budget": 890000,
+   "undertone": "cool",
+   "kebutuhan": "pesta"
+  },
+  "paket": [
+   "P-01",
+   "P-04",
+   "P-11",
+   "P-13",
+   "P-16",
+   "P-19",
+   "P-22",
+   "P-29",
+   "P-31",
+   "P-34",
+   "P-38",
+   "P-41",
+   "P-47",
+   "P-50"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-088",
+  "profil": {
+   "kulit": 7.0,
+   "coverage": 2.6,
+   "budget": 720000,
+   "undertone": "cool",
+   "kebutuhan": "pesta"
+  },
+  "paket": [
+   "P-01",
+   "P-04",
+   "P-10",
+   "P-13",
+   "P-16",
+   "P-19",
+   "P-22",
+   "P-29",
+   "P-31",
+   "P-34",
+   "P-38",
+   "P-40",
+   "P-47",
+   "P-49"
+  ],
+  "rating": 3,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-089",
+  "profil": {
+   "kulit": 5.0,
+   "coverage": 5.0,
+   "budget": 350000,
+   "undertone": "warm",
+   "kebutuhan": "kampus"
+  },
+  "paket": [
+   "P-02",
+   "P-07",
+   "P-10",
+   "P-14",
+   "P-31",
+   "P-40",
+   "P-52"
+  ],
+  "rating": 5,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-090",
+  "profil": {
+   "kulit": 8.4,
+   "coverage": 1.0,
+   "budget": 770000,
+   "undertone": "warm",
+   "kebutuhan": "pesta"
+  },
+  "paket": [
+   "P-01",
+   "P-04",
+   "P-10",
+   "P-13",
+   "P-16",
+   "P-19",
+   "P-22",
+   "P-29",
+   "P-31",
+   "P-34",
+   "P-37",
+   "P-41",
+   "P-47",
+   "P-49"
+  ],
+  "rating": 3,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-091",
+  "profil": {
+   "kulit": 8.6,
+   "coverage": 7.7,
+   "budget": 220000,
+   "undertone": "neutral",
+   "kebutuhan": "kampus"
+  },
+  "paket": [
+   "P-07",
+   "P-10",
+   "P-13",
+   "P-31",
+   "P-40",
+   "P-52"
+  ],
+  "rating": 5,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-092",
+  "profil": {
+   "kulit": 5.0,
+   "coverage": 5.2,
+   "budget": 610000,
+   "undertone": "neutral",
+   "kebutuhan": "kampus"
+  },
+  "paket": [
+   "P-02",
+   "P-08",
+   "P-11",
+   "P-14",
+   "P-32",
+   "P-41",
+   "P-53"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-093",
+  "profil": {
+   "kulit": 4.7,
+   "coverage": 4.3,
+   "budget": 1470000,
+   "undertone": "cool",
+   "kebutuhan": "pesta"
+  },
+  "paket": [
+   "P-02",
+   "P-04",
+   "P-11",
+   "P-14",
+   "P-18",
+   "P-21",
+   "P-22",
+   "P-29",
+   "P-32",
+   "P-35",
+   "P-39",
+   "P-41",
+   "P-48",
+   "P-50"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-094",
+  "profil": {
+   "kulit": 7.8,
+   "coverage": 3.5,
+   "budget": 430000,
+   "undertone": "warm",
+   "kebutuhan": "kampus"
+  },
+  "paket": [
+   "P-02",
+   "P-07",
+   "P-10",
+   "P-13",
+   "P-32",
+   "P-41",
+   "P-52"
+  ],
+  "rating": 5,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-095",
+  "profil": {
+   "kulit": 2.2,
+   "coverage": 7.2,
+   "budget": 560000,
+   "undertone": "cool",
+   "kebutuhan": "kampus"
+  },
+  "paket": [
+   "P-02",
+   "P-08",
+   "P-11",
+   "P-14",
+   "P-32",
+   "P-40",
+   "P-52"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-096",
+  "profil": {
+   "kulit": 5.9,
+   "coverage": 2.4,
+   "budget": 320000,
+   "undertone": "warm",
+   "kebutuhan": "harian"
+  },
+  "paket": [
+   "P-07",
+   "P-14",
+   "P-32",
+   "P-52"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-097",
+  "profil": {
+   "kulit": 6.6,
+   "coverage": 2.9,
+   "budget": 1020000,
+   "undertone": "cool",
+   "kebutuhan": "pesta"
+  },
+  "paket": [
+   "P-02",
+   "P-04",
+   "P-10",
+   "P-13",
+   "P-16",
+   "P-19",
+   "P-22",
+   "P-29",
+   "P-31",
+   "P-34",
+   "P-39",
+   "P-41",
+   "P-48",
+   "P-50"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-098",
+  "profil": {
+   "kulit": 0.9,
+   "coverage": 5.1,
+   "budget": 430000,
+   "undertone": "warm",
+   "kebutuhan": "kampus"
+  },
+  "paket": [
+   "P-02",
+   "P-07",
+   "P-11",
+   "P-14",
+   "P-31",
+   "P-40",
+   "P-52"
+  ],
+  "rating": 5,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-099",
+  "profil": {
+   "kulit": 8.7,
+   "coverage": 1.0,
+   "budget": 610000,
+   "undertone": "neutral",
+   "kebutuhan": "pesta"
+  },
+  "paket": [
+   "P-01",
+   "P-04",
+   "P-10",
+   "P-13",
+   "P-16",
+   "P-19",
+   "P-22",
+   "P-29",
+   "P-31",
+   "P-34",
+   "P-37",
+   "P-40",
+   "P-46",
+   "P-49"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-100",
+  "profil": {
+   "kulit": 5.8,
+   "coverage": 5.3,
+   "budget": 600000,
+   "undertone": "warm",
+   "kebutuhan": "kampus"
+  },
+  "paket": [
+   "P-01",
+   "P-08",
+   "P-11",
+   "P-14",
+   "P-32",
+   "P-41",
+   "P-53"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-101",
+  "profil": {
+   "kulit": 5.7,
+   "coverage": 1.6,
+   "budget": 250000,
+   "undertone": "cool",
+   "kebutuhan": "kampus"
+  },
+  "paket": [
+   "P-01",
+   "P-07",
+   "P-10",
+   "P-13",
+   "P-31",
+   "P-40",
+   "P-52"
+  ],
+  "rating": 5,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-102",
+  "profil": {
+   "kulit": 5.9,
+   "coverage": 5.4,
+   "budget": 830000,
+   "undertone": "neutral",
+   "kebutuhan": "pesta"
+  },
+  "paket": [
+   "P-01",
+   "P-04",
+   "P-10",
+   "P-14",
+   "P-16",
+   "P-19",
+   "P-22",
+   "P-29",
+   "P-32",
+   "P-34",
+   "P-37",
+   "P-41",
+   "P-47",
+   "P-49"
+  ],
+  "rating": 3,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-103",
+  "profil": {
+   "kulit": 6.0,
+   "coverage": 5.1,
+   "budget": 290000,
+   "undertone": "cool",
+   "kebutuhan": "kampus"
+  },
+  "paket": [
+   "P-01",
+   "P-07",
+   "P-10",
+   "P-13",
+   "P-31",
+   "P-40",
+   "P-53"
+  ],
+  "rating": 5,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-104",
+  "profil": {
+   "kulit": 4.4,
+   "coverage": 8.9,
+   "budget": 390000,
+   "undertone": "neutral",
+   "kebutuhan": "kampus"
+  },
+  "paket": [
+   "P-02",
+   "P-07",
+   "P-10",
+   "P-14",
+   "P-31",
+   "P-40",
+   "P-52"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-105",
+  "profil": {
+   "kulit": 8.5,
+   "coverage": 2.6,
+   "budget": 1000000,
+   "undertone": "cool",
+   "kebutuhan": "pesta"
+  },
+  "paket": [
+   "P-01",
+   "P-04",
+   "P-11",
+   "P-13",
+   "P-16",
+   "P-19",
+   "P-22",
+   "P-29",
+   "P-31",
+   "P-34",
+   "P-39",
+   "P-41",
+   "P-48",
+   "P-50"
+  ],
+  "rating": 5,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-106",
+  "profil": {
+   "kulit": 10.0,
+   "coverage": 4.3,
+   "budget": 290000,
+   "undertone": "cool",
+   "kebutuhan": "kampus"
+  },
+  "paket": [
+   "P-01",
+   "P-07",
+   "P-10",
+   "P-13",
+   "P-31",
+   "P-40",
+   "P-53"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-107",
+  "profil": {
+   "kulit": 4.4,
+   "coverage": 6.0,
+   "budget": 450000,
+   "undertone": "warm",
+   "kebutuhan": "kampus"
+  },
+  "paket": [
+   "P-02",
+   "P-07",
+   "P-11",
+   "P-14",
+   "P-32",
+   "P-40",
+   "P-52"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-108",
+  "profil": {
+   "kulit": 1.1,
+   "coverage": 5.4,
+   "budget": 1330000,
+   "undertone": "warm",
+   "kebutuhan": "pesta"
+  },
+  "paket": [
+   "P-02",
+   "P-06",
+   "P-11",
+   "P-14",
+   "P-18",
+   "P-19",
+   "P-24",
+   "P-28",
+   "P-32",
+   "P-34",
+   "P-37",
+   "P-40",
+   "P-46",
+   "P-49"
+  ],
+  "rating": 3,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-109",
+  "profil": {
+   "kulit": 2.4,
+   "coverage": 8.8,
+   "budget": 170000,
+   "undertone": "neutral",
+   "kebutuhan": "harian"
+  },
+  "paket": [
+   "P-07",
+   "P-14",
+   "P-52"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-110",
+  "profil": {
+   "kulit": 0.8,
+   "coverage": 2.4,
+   "budget": 500000,
+   "undertone": "warm",
+   "kebutuhan": "kampus"
+  },
+  "paket": [
+   "P-02",
+   "P-08",
+   "P-11",
+   "P-14",
+   "P-31",
+   "P-40",
+   "P-52"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-111",
+  "profil": {
+   "kulit": 6.7,
+   "coverage": 5.6,
+   "budget": 730000,
+   "undertone": "neutral",
+   "kebutuhan": "pesta"
+  },
+  "paket": [
+   "P-01",
+   "P-04",
+   "P-10",
+   "P-13",
+   "P-16",
+   "P-19",
+   "P-22",
+   "P-29",
+   "P-31",
+   "P-34",
+   "P-37",
+   "P-41",
+   "P-47",
+   "P-49"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-112",
+  "profil": {
+   "kulit": 1.4,
+   "coverage": 2.0,
+   "budget": 360000,
+   "undertone": "warm",
+   "kebutuhan": "kampus"
+  },
+  "paket": [
+   "P-08",
+   "P-14",
+   "P-31",
+   "P-40",
+   "P-52"
+  ],
+  "rating": 5,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-113",
+  "profil": {
+   "kulit": 7.1,
+   "coverage": 5.5,
+   "budget": 600000,
+   "undertone": "cool",
+   "kebutuhan": "kampus"
+  },
+  "paket": [
+   "P-01",
+   "P-08",
+   "P-11",
+   "P-14",
+   "P-31",
+   "P-41",
+   "P-53"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-114",
+  "profil": {
+   "kulit": 8.1,
+   "coverage": 5.0,
+   "budget": 810000,
+   "undertone": "warm",
+   "kebutuhan": "pesta"
+  },
+  "paket": [
+   "P-01",
+   "P-04",
+   "P-10",
+   "P-13",
+   "P-16",
+   "P-19",
+   "P-22",
+   "P-29",
+   "P-31",
+   "P-34",
+   "P-39",
+   "P-41",
+   "P-47",
+   "P-49"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-115",
+  "profil": {
+   "kulit": 5.1,
+   "coverage": 2.4,
+   "budget": 410000,
+   "undertone": "neutral",
+   "kebutuhan": "kampus"
+  },
+  "paket": [
+   "P-02",
+   "P-07",
+   "P-10",
+   "P-14",
+   "P-31",
+   "P-41",
+   "P-52"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-116",
+  "profil": {
+   "kulit": 7.7,
+   "coverage": 5.7,
+   "budget": 380000,
+   "undertone": "warm",
+   "kebutuhan": "kampus"
+  },
+  "paket": [
+   "P-01",
+   "P-07",
+   "P-10",
+   "P-13",
+   "P-31",
+   "P-41",
+   "P-53"
+  ],
+  "rating": 5,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-117",
+  "profil": {
+   "kulit": 8.7,
+   "coverage": 5.4,
+   "budget": 230000,
+   "undertone": "cool",
+   "kebutuhan": "harian"
+  },
+  "paket": [
+   "P-07",
+   "P-14",
+   "P-31",
+   "P-53"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-118",
+  "profil": {
+   "kulit": 3.5,
+   "coverage": 4.9,
+   "budget": 270000,
+   "undertone": "neutral",
+   "kebutuhan": "kampus"
+  },
+  "paket": [
+   "P-07",
+   "P-10",
+   "P-14",
+   "P-31",
+   "P-40",
+   "P-52"
+  ],
+  "rating": 3,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-119",
+  "profil": {
+   "kulit": 6.1,
+   "coverage": 4.6,
+   "budget": 500000,
+   "undertone": "cool",
+   "kebutuhan": "kampus"
+  },
+  "paket": [
+   "P-01",
+   "P-07",
+   "P-11",
+   "P-14",
+   "P-32",
+   "P-41",
+   "P-53"
+  ],
+  "rating": 5,
+  "sumber": "sintetis"
+ },
+ {
+  "id": "K-120",
+  "profil": {
+   "kulit": 0.5,
+   "coverage": 5.9,
+   "budget": 520000,
+   "undertone": "warm",
+   "kebutuhan": "pesta"
+  },
+  "paket": [
+   "P-02",
+   "P-04",
+   "P-11",
+   "P-14",
+   "P-19",
+   "P-31",
+   "P-37",
+   "P-40",
+   "P-46",
+   "P-49"
+  ],
+  "rating": 4,
+  "sumber": "sintetis"
+ }
+]

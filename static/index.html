@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GlowMatch — Teman Pencari Makeupmu</title>
+<style>
+:root{--bg:#fdf6f9;--card:#fff;--ink:#2b1b24;--mute:#7a6671;--line:#efdbe5;--pri:#ad1457;--pri-ink:#fff;--soft:#fce4ec;--ok:#2e7d32;--warn:#e65100;--err-bg:#fdecea;--err:#b3261e}
+[data-theme=dark]{--bg:#17101a;--card:#221823;--ink:#f6e8ef;--mute:#b79eab;--line:#3a2a3a;--pri:#f48fb1;--pri-ink:#2b1020;--soft:#3a1d2c;--ok:#81c784;--warn:#ffb74d;--err-bg:#3d1f1f;--err:#ffb4ab}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
+header{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:12px;padding:10px 20px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px}.logo small{display:block;font-weight:400;font-size:12px;color:var(--mute)}
+.logo i{font-style:normal;width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,#ec407a,#7e57c2);display:grid;place-items:center;color:#fff}
+nav{display:flex;gap:4px;flex:1 1 460px;min-width:0;justify-content:center;flex-wrap:wrap}
+nav button,.btn{font:inherit;border:1px solid transparent;background:none;color:var(--mute);padding:8px 14px;border-radius:999px;cursor:pointer}
+nav button.on{background:var(--soft);color:var(--pri);font-weight:600}nav button:hover{color:var(--pri)}
+.btn{border-color:var(--line);background:var(--card);color:var(--ink)}.btn.pri{background:var(--pri);color:var(--pri-ink);border-color:var(--pri);font-weight:600}.btn:disabled{opacity:.5}
+#theme{flex:0 0 auto;white-space:nowrap;min-width:max-content}
+#banner{display:none;padding:10px 20px;background:var(--err-bg);color:var(--err);font-size:14px}#banner.info{background:var(--soft);color:var(--pri)}
+main{max-width:1000px;margin:0 auto;padding:24px 16px 80px}section{display:none}section.on{display:block}
+h1{font-size:30px;margin:0 0 6px}h2{margin:24px 0 8px}.eyebrow{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--pri);font-weight:700}.mute{color:var(--mute)}
+.hero{text-align:center;padding:30px 0 10px}.hero .mascot{font-size:64px}.hero h1{font-size:44px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:16px 0}.chip{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:8px 14px;cursor:pointer;font:inherit;color:var(--ink)}.chip:hover{border-color:var(--pri)}
+#chat{display:flex;flex-direction:column;gap:10px;margin:10px 0 90px}.msg{max-width:85%;padding:10px 14px;border-radius:16px;border:1px solid var(--line);background:var(--card)}.msg.me{align-self:flex-end;background:var(--soft)}
+.composer{position:fixed;left:0;right:0;bottom:0;background:linear-gradient(transparent,var(--bg) 30%);padding:16px}.composer form{max-width:840px;margin:0 auto;display:flex;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 6px 6px 18px;box-shadow:0 4px 20px #0002}
+.composer input{flex:1;border:0;background:none;color:var(--ink);font:inherit;outline:none}.composer .send{width:42px;height:42px;border-radius:50%;border:0;background:var(--pri);color:var(--pri-ink);font-size:18px;cursor:pointer}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin:12px 0}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--mute);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.05em}
+.scroll{overflow-x:auto}.tag{display:inline-block;background:var(--soft);color:var(--pri);border-radius:999px;padding:2px 10px;font-size:12px;margin:2px 4px 2px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}.prod{border:1px solid var(--line);border-radius:14px;padding:12px;background:var(--card)}.prod b{display:block}.price{color:var(--pri);font-weight:700}
+.bar{height:8px;border-radius:4px;background:var(--line);overflow:hidden;min-width:90px}.bar>div{height:100%;background:var(--pri)}
+.heart{border:0;background:none;font-size:18px;cursor:pointer;color:var(--pri)}
+.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.row.sp{justify-content:space-between}
+input,select{font:inherit;padding:9px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+dialog{border:1px solid var(--line);border-radius:18px;background:var(--card);color:var(--ink);max-width:460px;width:92%}dialog::backdrop{background:#0006}
+.f{display:grid;gap:4px;margin:10px 0}.f label{font-size:13px;color:var(--mute)}.f select,.f input{width:100%}
+.ok{color:var(--ok)}.warn{color:var(--warn)}pre{white-space:pre-wrap}
+@media(max-width:640px){header{padding:10px 12px}.hero h1{font-size:32px}nav{justify-content:flex-start;flex-basis:100%;order:3}#theme{margin-left:auto}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo"><i>✨</i><div>GlowMatch<small>Teman Pencari Makeupmu</small></div></div>
+  <nav id="nav"></nav>
+  <button class="btn" id="theme" title="Ganti tema">🌙 Gelap</button>
+</header>
+<div id="banner"></div>
+<main>
+<section id="beranda">
+  <div id="hero" class="hero">
+    <div class="mascot">💄</div>
+    <h1>Hai, aku GlowMatch!</h1>
+    <p class="mute">Bingung pilih makeup? Ceritakan jenis kulit, kebutuhan, dan budgetmu.<br>Aku susun rutinitas makeup yang pas, lengkap dengan alasannya.</p>
+    <div class="chips" id="chips"></div>
+    <button class="btn" id="quickBtn">⚡ Pilih cepat</button>
+  </div>
+  <div id="chat"></div>
+</section>
+
+<section id="rekomendasi"></section>
+<section id="bandingkan"></section>
+<section id="favorit"></section>
+<section id="metodologi"></section>
+<section id="katalog"></section>
+</main>
+
+<div class="composer" id="composer"><form id="chatForm"><input id="msg" autocomplete="off" placeholder="Ceritakan kebutuhanmu, misalnya: kulit berminyak buat kuliah budget 300 ribu"><button class="send" aria-label="Kirim">➤</button></form></div>
+
+<dialog id="quick"><form method="dialog" id="quickForm">
+  <h3 style="margin-top:0">Pilih cepat</h3>
+  <div class="f"><label>Jenis kulit</label><select name="kulit"><option value="2">Kering</option><option value="5" selected>Normal</option><option value="6.5">Kombinasi</option><option value="8.5">Berminyak</option></select></div>
+  <div class="f"><label>Coverage yang diinginkan</label><select name="coverage"><option value="2.5">Ringan (natural)</option><option value="5" selected>Sedang</option><option value="8">Tinggi (menutup noda)</option></select></div>
+  <div class="f"><label>Undertone</label><select name="undertone"><option value="neutral">Netral / tidak tahu</option><option value="cool">Cool (kemerahan/pink)</option><option value="warm">Warm (kekuningan)</option></select></div>
+  <div class="f"><label>Kebutuhan</label><select name="kebutuhan"><option value="harian">Harian santai</option><option value="kampus" selected>Kuliah / kerja</option><option value="pesta">Pesta / acara</option></select></div>
+  <div class="f"><label>Budget total (Rp)</label><input name="budget" type="number" min="30000" step="10000" value="300000"></div>
+  <div class="row sp" style="margin-top:14px"><button type="button" class="btn" id="quickCancel">Batal</button><button class="btn pri" value="ok">Cari rekomendasi</button></div>
+</form></dialog>
+
+<script>
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const rp=n=>"Rp"+new Intl.NumberFormat("id-ID").format(Math.round(n));
+const ROUTES=[["beranda","Beranda"],["rekomendasi","Rekomendasi"],["bandingkan","Bandingkan"],["favorit","Favorit"],["metodologi","Metodologi"],["katalog","Katalog"]];
+const S={profil:{},last:null,mode:"hybrid",catalog:null,favs:JSON.parse(localStorage.getItem("gm_favs")||"[]"),cmp:[],method:null,fb:null};
+
+/* ---------- API & koneksi ---------- */
+function banner(t,info){const b=$("#banner");b.textContent=t||"";b.className=info?"info":"";b.style.display=t?"block":"none"}
+async function api(path,opt){
+  try{const r=await fetch(path,{headers:{"Content-Type":"application/json"},...opt});
+    if(!r.ok)throw new Error((await r.json().catch(()=>({}))).detail||r.status);
+    banner("");return await r.json();
+  }catch(e){banner("Server belum merespons. Coba lagi beberapa saat. ("+e.message+")");throw e}
+}
+async function wake(){for(let i=0;i<8;i++){try{const r=await fetch("/api/health");if(r.ok){banner("");return true}}catch(e){}
+  banner("Menghubungkan ke server… (percobaan "+(i+1)+")",true);await new Promise(r=>setTimeout(r,4000))}
+  banner("Server belum merespons. Coba lagi beberapa saat.");return false}
+
+/* ---------- navigasi ---------- */
+$("#nav").innerHTML=ROUTES.map(([k,t])=>`<button data-r="${k}">${t}${k==="favorit"?` <span class="tag" id="favCount">${S.favs.length}</span>`:""}</button>`).join("");
+$("#nav").onclick=e=>{const b=e.target.closest("button");if(b)location.hash=b.dataset.r};
+function route(){const r=(location.hash||"#beranda").slice(1);const k=ROUTES.some(x=>x[0]===r)?r:"beranda";
+  $$("section").forEach(s=>s.classList.toggle("on",s.id===k));$$("#nav button").forEach(b=>b.classList.toggle("on",b.dataset.r===k));
+  $("#composer").style.display=k==="beranda"?"block":"none";
+  ({rekomendasi:viewRec,bandingkan:viewCmp,favorit:viewFav,metodologi:viewMet,katalog:viewCat}[k]||(()=>{}))();scrollTo(0,0)}
+addEventListener("hashchange",route);
+
+/* ---------- tema ---------- */
+function theme(t){document.documentElement.dataset.theme=t;localStorage.setItem("gm_theme",t);$("#theme").textContent=t==="dark"?"☀️ Terang":"🌙 Gelap"}
+$("#theme").onclick=()=>theme(document.documentElement.dataset.theme==="dark"?"light":"dark");
+theme(localStorage.getItem("gm_theme")||"light");
+
+/* ---------- chat ---------- */
+const EX=["Kulit berminyak buat kuliah, budget 300 ribu","Kulit kering buat pesta, budget 1,5 juta","Kulit normal harian, budget 150 ribu"];
+$("#chips").innerHTML=EX.map(t=>`<button class="chip">${esc(t)}</button>`).join("");
+$("#chips").onclick=e=>{if(e.target.classList.contains("chip"))send(e.target.textContent)};
+function bubble(t,me){const d=document.createElement("div");d.className="msg"+(me?" me":"");d.innerHTML=t;$("#chat").append(d);d.scrollIntoView({block:"end"});return d}
+async function send(text){
+  text=text.trim();if(!text)return;$("#hero").style.display="none";bubble(esc(text),true);$("#msg").value="";
+  const w=bubble('<span class="mute">Sebentar, aku periksa dulu…</span>');
+  try{const r=await api("/api/chat",{method:"POST",body:JSON.stringify({message:text,profil:S.profil,mode:S.mode})});
+    S.profil=r.profil;w.innerHTML=esc(r.reply);
+    if(r.hasil){S.last=r.hasil;S.fb=null;w.insertAdjacentHTML("beforeend",miniCard(r.hasil))}
+  }catch(e){w.textContent="Maaf, aku belum bisa menjawab. Permintaan belum berhasil diproses. Coba lagi beberapa saat."}
+}
+function miniCard(h){return `<div class="card" style="margin:10px 0 0"><div class="row sp"><b>${rp(h.total)}</b><span class="mute">budget ${rp(h.budget)}</span></div>
+ <div>${h.paket.map(i=>`<span class="tag">${esc(i.kategori)}: ${esc(i.nama)}</span>`).join("")}</div>
+ <div style="margin-top:10px"><a class="btn pri" href="#rekomendasi" style="text-decoration:none;display:inline-block">Lihat detail & alasan</a></div></div>`}
+$("#chatForm").onsubmit=e=>{e.preventDefault();send($("#msg").value)};
+
+/* ---------- pilih cepat ---------- */
+$("#quickBtn").onclick=()=>$("#quick").showModal();$("#quickCancel").onclick=()=>$("#quick").close();
+$("#quickForm").onsubmit=async e=>{const f=Object.fromEntries(new FormData(e.target));
+  const p={kulit:+f.kulit,coverage:+f.coverage,budget:+f.budget,undertone:f.undertone,kebutuhan:f.kebutuhan};
+  S.profil=p;$("#hero").style.display="none";bubble("Pilih cepat: "+esc(`kulit ${$("[name=kulit] option:checked").text}, ${f.kebutuhan}, budget ${rp(f.budget)}`),true);
+  try{const h=await api("/api/recommend",{method:"POST",body:JSON.stringify({profil:p,mode:S.mode})});S.last=h;S.fb=null;
+    bubble(esc(`Ini paketnya, totalnya ${rp(h.total)}.`)+miniCard(h))}catch(e){bubble("Maaf, aku belum bisa menjawab. Coba lagi beberapa saat.")}};
+
+/* ---------- favorit & bandingkan ---------- */
+function toggleFav(id){S.favs=S.favs.includes(id)?S.favs.filter(x=>x!==id):[...S.favs,id];localStorage.setItem("gm_favs",JSON.stringify(S.favs));$("#favCount").textContent=S.favs.length;route()}
+function toggleCmp(id){if(S.cmp.includes(id))S.cmp=S.cmp.filter(x=>x!==id);else{if(S.cmp.length>=3){alert("Maksimal 3 produk");return}S.cmp.push(id)}route()}
+async function cat(){if(!S.catalog)S.catalog=await api("/api/catalog");return S.catalog}
+const prodById=async id=>(await cat()).produk.find(p=>p.id===id);
+const acts=id=>`<button class="heart" title="Favorit" onclick="toggleFav('${id}')">${S.favs.includes(id)?"♥":"♡"}</button><button class="btn" style="padding:2px 10px;font-size:12px" onclick="toggleCmp('${id}')">${S.cmp.includes(id)?"✓ Bandingkan":"+ Bandingkan"}</button>`;
+
+/* ---------- rekomendasi ---------- */
+const LBL={kulit:"Kulit",coverage:"Coverage",budget:"Budget",undertone:"Undertone",kebutuhan:"Kebutuhan"};
+function viewRec(){const el=$("#rekomendasi"),h=S.last;
+  if(!h){el.innerHTML=`<div class="eyebrow">Pilihan untukmu</div><h1>Paket makeup yang cocok</h1><p class="mute">Belum ada hasil. Ceritakan kebutuhan dan budgetmu di Beranda, lalu tampilkan rekomendasinya.</p><a class="btn pri" href="#beranda" style="text-decoration:none">Ke Beranda</a>`;return}
+  const p=h.profil;
+  el.innerHTML=`<div class="eyebrow">Pilihan untukmu</div><h1>Paket makeup yang cocok</h1>
+  <div class="row sp"><div>${Object.entries({kulit:p.kulit,coverage:p.coverage,budget:rp(p.budget),undertone:p.undertone,kebutuhan:p.kebutuhan}).map(([k,v])=>`<span class="tag">${LBL[k]}: ${esc(v)}</span>`).join("")}</div>
+  <label class="mute">Mode: <select id="modeSel"><option value="hybrid">CBR + Fuzzy (usulan)</option><option value="cbr">CBR saja (baseline)</option></select></label></div>
+  <div class="card"><div class="row sp"><div><span class="mute">Total</span><br><b style="font-size:26px">${rp(h.total)}</b> <span class="${h.sesuai_budget?"ok":"warn"}">${h.sesuai_budget?"✓ sesuai budget":"⚠ melebihi budget"}</span></div><div class="mute">Budget ${rp(h.budget)} • ${h.paket.length} produk</div></div></div>
+  ${h.catatan.map(c=>`<div class="card warn">${esc(c)}</div>`).join("")}
+  <div class="card scroll"><table><thead><tr><th>Kategori</th><th>Produk</th><th>Harga</th><th>Kenapa dipilih</th><th></th></tr></thead><tbody>
+  ${h.paket.map(i=>`<tr><td><b>${esc(i.kategori)}</b><br><span class="mute" style="font-size:12px">${esc(i.grup)}</span></td><td>${esc(i.nama)}<br><span class="mute" style="font-size:12px">${esc(i.merek)}</span></td><td class="price">${rp(i.harga)}</td>
+  <td>${i.alasan.length?i.alasan.map(a=>`<span class="tag">${esc(a)}</span>`).join(""):'<span class="mute">kelas harga sesuai budget</span>'}<div class="bar" title="Skor kecocokan ${i.skor}"><div style="width:${Math.round(i.skor*100)}%"></div></div><span class="mute" style="font-size:12px">skor ${i.skor} • dari ${i.sumber==="kasus"?"kasus mirip":"penilaian katalog"}</span></td><td style="white-space:nowrap">${acts(i.id)}</td></tr>`).join("")}</tbody></table></div>
+  ${h.revisi.length?`<h2>Penyesuaian (Revise)</h2><div class="card">${h.revisi.map(r=>`<div>• ${esc(r)}</div>`).join("")}</div>`:""}
+  <h2>Kasus mirip yang dipakai (CBR)</h2><div class="card scroll"><table><thead><tr><th>Kasus</th><th>Kemiripan</th><th>Profil</th><th>Rating</th><th>Dipakai</th></tr></thead><tbody>
+  ${h.kasus_mirip.map(c=>`<tr><td>${esc(c.id)}</td><td>${(c.sim*100).toFixed(1)}%</td><td class="mute">kulit ${c.profil.kulit}, cov ${c.profil.coverage}, ${rp(c.profil.budget)}, ${esc(c.profil.undertone)}, ${esc(c.profil.kebutuhan)}</td><td>${c.rating}/5</td><td>${c.dipakai?"✓":"—"}</td></tr>`).join("")}</tbody></table></div>
+  <h2>Beri penilaian</h2><div class="card" id="fb">${S.fb?`<b>${esc(S.fb)}</b>`:`<p class="mute" style="font-size:13px">Penyimpanan memakai berkas JSON, bukan database server. Kasus hanya disimpan bila rating minimal 4 dan kamu memberi persetujuan.</p><div class="row"><select id="rate"><option value="5">★★★★★ 5</option><option value="4">★★★★ 4</option><option value="3">★★★ 3</option><option value="2">★★ 2</option><option value="1">★ 1</option></select>
+  <button class="btn pri" id="fbBtn">Kirim</button></div><label class="row" style="margin-top:10px;font-size:14px"><input type="checkbox" id="consent"> Izinkan penyimpanan kasus ini jika aku memberi penilaian. Yang disimpan hanya kebutuhan terstruktur, produk, dan penilaian — bukan percakapan atau catatan bebas.</label>`}</div>`;
+  $("#modeSel").value=h.mode;
+  $("#modeSel").onchange=async e=>{S.mode=e.target.value;S.last=await api("/api/recommend",{method:"POST",body:JSON.stringify({profil:S.last.profil,mode:S.mode})});viewRec()};
+  const b=$("#fbBtn");if(b)b.onclick=async()=>{try{const r=await api("/api/feedback",{method:"POST",body:JSON.stringify({profil:h.profil,paket:h.paket.map(i=>i.id),rating:+$("#rate").value,consent:$("#consent").checked})});S.fb=r.pesan;viewRec()}catch(e){S.fb="Penilaian belum dapat disimpan. Periksa koneksi atau status penyimpanan server.";viewRec()}}}
+
+/* ---------- bandingkan ---------- */
+async function viewCmp(){const el=$("#bandingkan");el.innerHTML=`<div class="eyebrow">Perbandingan</div><h1>Bandingkan produk</h1>`;
+  if(!S.cmp.length){el.innerHTML+=`<p class="mute">Pilih 2–3 produk dari Rekomendasi atau Katalog dengan tombol “+ Bandingkan”.</p>`;return}
+  const ps=await Promise.all(S.cmp.map(prodById));const rows=[["Kategori",p=>p.kategori],["Merek",p=>p.merek],["Harga",p=>rp(p.harga)],["Finish",p=>p.finish],["Coverage",p=>p.coverage?p.coverage+"/10":"—"],["Cocok untuk kulit",p=>p.kulit.join(", ")],["Undertone",p=>p.undertone.join(", ")],["Stok",p=>p.stok>0?"tersedia":"habis"]];
+  el.innerHTML+=`<div class="card scroll"><table><thead><tr><th></th>${ps.map(p=>`<th>${esc(p.nama)}</th>`).join("")}</tr></thead><tbody>${rows.map(([l,f])=>`<tr><td class="mute">${l}</td>${ps.map(p=>`<td>${esc(f(p))}</td>`).join("")}</tr>`).join("")}<tr><td></td>${ps.map(p=>`<td>${acts(p.id)}</td>`).join("")}</tr></tbody></table></div>`}
+
+/* ---------- favorit ---------- */
+async function viewFav(){const el=$("#favorit");el.innerHTML=`<div class="eyebrow">Pilihan yang kamu simpan</div><h1>Produk favorit</h1><p class="mute">${S.favs.length} produk tersimpan di browser ini.</p>`;
+  if(!S.favs.length){el.innerHTML+=`<a class="btn pri" href="#katalog" style="text-decoration:none">Jelajahi katalog</a>`;return}
+  const ps=await Promise.all(S.favs.map(prodById));el.innerHTML+=`<div class="grid">${ps.filter(Boolean).map(prodCard).join("")}</div>`}
+const prodCard=p=>`<div class="prod"><span class="tag">${esc(p.kategori)}</span><b>${esc(p.nama)}</b><span class="mute">${esc(p.merek)} • ${esc(p.finish)}${p.coverage?" • coverage "+p.coverage+"/10":""}</span><div class="row sp" style="margin-top:8px"><span class="price">${rp(p.harga)}</span><span>${p.stok>0?'<span class="ok">tersedia</span>':'<span class="warn">habis</span>'}</span></div><div class="row" style="margin-top:6px">${acts(p.id)}</div></div>`;
+
+/* ---------- katalog ---------- */
+const CF={q:"",k:"",m:""};
+async function viewCat(){const el=$("#katalog"),c=await cat();
+  el.innerHTML=`<div class="eyebrow">Semua produk dalam data</div><h1>Katalog makeup</h1><p class="mute">Data contoh untuk prototipe (merek dan harga fiktif). Cek harga di toko sebelum membeli.</p>
+  <div class="row"><input id="cq" placeholder="Cari nama, merek, atau kategori" style="flex:1;min-width:200px" value="${esc(CF.q)}"><select id="ck"><option value="">Semua kategori</option>${c.kategori.map(k=>`<option ${CF.k===k.nama?"selected":""}>${esc(k.nama)}</option>`).join("")}</select>
+  <select id="cm"><option value="">Semua harga</option>${[50000,100000,200000].map(v=>`<option value="${v}" ${CF.m==v?"selected":""}>≤ ${rp(v)}</option>`).join("")}</select></div><div class="grid" id="cg" style="margin-top:14px"></div>`;
+  const draw=()=>{CF.q=$("#cq").value;CF.k=$("#ck").value;CF.m=$("#cm").value;
+    const l=c.produk.filter(p=>(!CF.k||p.kategori===CF.k)&&(!CF.m||p.harga<=+CF.m)&&(!CF.q||(p.nama+p.merek+p.kategori).toLowerCase().includes(CF.q.toLowerCase())));
+    $("#cg").innerHTML=l.map(prodCard).join("")||'<p class="mute">Tidak ada produk yang cocok.</p>'};
+  ["cq","ck","cm"].forEach(i=>$("#"+i).oninput=draw);draw()}
+
+/* ---------- metodologi ---------- */
+async function viewMet(){const el=$("#metodologi");if(!S.method)S.method=await api("/api/method");const m=S.method,h=S.last;
+  const sets=Object.entries(m.himpunan_fuzzy).map(([v,s])=>`<tr><td><b>${v}</b></td><td>${Object.entries(s).map(([k,p])=>`<span class="tag">${k}: trapesium(${p.map(n=>n>=1000?rp(n):n).join(", ")})</span>`).join("")}</td></tr>`).join("");
+  el.innerHTML=`<div class="eyebrow">Cara kerja</div><h1>Metodologi</h1>
+  <p class="mute">GlowMatch memakai dua metode AI: <b>Fuzzy Logic</b> untuk mengubah input yang tidak tegas menjadi nilai terukur, dan <b>Case-Based Reasoning (CBR)</b> untuk memakai pengalaman kasus mirip. Basis saat ini: ${m.jumlah_kasus} kasus dan ${m.jumlah_produk} produk (kasus awal bersifat contoh/sintetis dan bertambah lewat penilaian pengguna).</p>
+  <h2>1. Fuzzy Logic</h2><div class="card scroll"><p>Fuzzifikasi: nilai kulit (0–10), coverage (0–10), dan budget (Rp) diubah menjadi derajat keanggotaan himpunan berikut.</p><table><tbody>${sets}</tbody></table>
+  <p>Inferensi (Sugeno): kering → matte 0, normal → 0,5, berminyak → 1. Hasilnya dipakai untuk menilai finish produk (matte/dewy). Budget hemat/menengah/premium → preferensi kelas harga 0/0,5/1.</p></div>
+  <h2>2. CBR</h2><div class="card"><ol><li><b>Retrieve</b>: hitung Sim(q,c) = Σ(wᵢ·simᵢ)/Σwᵢ. Bobot: ${Object.entries(m.bobot).map(([k,v])=>`${k} ${v}`).join(", ")}. Ambil k = ${m.k} kasus teratas dengan kemiripan ≥ ${m.min_sim}.</li>
+  <li><b>Reuse</b>: ambil produk dari paket kasus mirip (voting berbobot kemiripan).</li><li><b>Revise</b>: ganti produk yang stoknya habis, kurang cocok, atau melebihi budget, dan susun urutan rutinitas.</li>
+  <li><b>Retain</b>: simpan kasus baru bila rating ≥ 4 dan pengguna setuju.</li></ol></div>
+  <h2>3. Hasil terakhirmu</h2>${h?`<div class="card"><p>Keanggotaan fuzzy:</p>${Object.entries(h.fuzzy.keanggotaan).map(([v,mm])=>`<div style="margin:6px 0"><b>${v}</b> ${Object.entries(mm).map(([k,x])=>`<div class="row"><span style="width:90px">${k}</span><div class="bar" style="flex:1"><div style="width:${x*100}%"></div></div><span>${x.toFixed(2)}</span></div>`).join("")}</div>`).join("")}
+  <p>Preferensi matte = <b>${h.fuzzy.matte}</b>, preferensi kelas harga = <b>${h.fuzzy.tier}</b> (mode: ${h.mode==="hybrid"?"CBR + Fuzzy":"CBR saja"}).</p>
+  <div class="scroll"><table><thead><tr><th>Kasus</th>${Object.keys(m.bobot).map(k=>`<th>sim ${k}</th>`).join("")}<th>Total</th></tr></thead><tbody>${h.kasus_mirip.map(c=>`<tr><td>${esc(c.id)}</td>${Object.keys(m.bobot).map(k=>`<td>${c.detail[k]}</td>`).join("")}<td><b>${c.sim}</b></td></tr>`).join("")}</tbody></table></div></div>`:'<p class="mute">Belum ada rekomendasi. Coba dulu di Beranda.</p>'}`}
+
+route();wake();
+</script>
+</body>
+</html>
